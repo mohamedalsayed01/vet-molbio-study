@@ -284,6 +284,7 @@ function study() {
     '</textarea><small id="note-status">تُحفظ ملاحظاتك أثناء الكتابة.</small></section></div></div>';
   segmentProse();
   scrolledCue = null;
+  resetWordHighlight();
   renderRail();
   renderStudyAudio();
 }
@@ -1025,6 +1026,157 @@ let followedCue = null;
 let scrolledCue = null;
 let studyAudioJump = null;
 let lastAudioSave = 0;
+let renderedDockCue = null;
+let renderedCaptionCue = null;
+let activeWordMark = null;
+let activeLineEl = null;
+let lastWordIdx = -1;
+let lastHitKey = "";
+let proseCursor = 0;
+let wordTicker = null;
+const escRe = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function clearProseWordMark() {
+  if (activeWordMark?.isConnected) {
+    const parent = activeWordMark.parentNode;
+    parent.replaceChild(document.createTextNode(activeWordMark.textContent), activeWordMark);
+    parent.normalize();
+  }
+  activeWordMark = null;
+  if (activeLineEl?.isConnected) activeLineEl.classList.remove("line-hl");
+  activeLineEl = null;
+}
+function resetWordHighlight() {
+  clearProseWordMark();
+  renderedCaptionCue = null;
+  lastWordIdx = -1;
+  lastHitKey = "";
+  proseCursor = 0;
+}
+function findActiveWordIndex(words, pos) {
+  if (!words?.length) return -1;
+  let lo = 0, hi = words.length - 1, ans = -1;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    if (words[mid][0] <= pos + 0.08) {
+      ans = mid;
+      lo = mid + 1;
+    } else hi = mid - 1;
+  }
+  return ans;
+}
+function renderKaraokeWords(container, cue) {
+  if (!cue?.words?.length) {
+    container.textContent = cue?.text || "لا يوجد نص منطوق عند هذا الموضع.";
+    return;
+  }
+  container.innerHTML = cue.words.map((w, i) =>
+    '<span class="karaoke-w" data-wi="' + i + '">' + esc(w[2]) + "</span>"
+  ).join(" ");
+}
+function markKaraokeWord(container, idx) {
+  const prev = container.querySelector(".karaoke-w.is-now");
+  if (prev && Number(prev.dataset.wi) === idx) return;
+  if (prev) prev.classList.remove("is-now");
+  const cur = idx >= 0 ? container.querySelector('.karaoke-w[data-wi="' + idx + '"]') : null;
+  if (!cur) return;
+  cur.classList.add("is-now");
+  if (container.scrollHeight > container.clientHeight + 4) {
+    container.scrollTop = Math.max(0, cur.offsetTop - container.offsetTop - container.clientHeight / 2 + cur.offsetHeight / 2);
+  }
+}
+function highlightProseTerm(viewer, cue, wordIdx, shouldScroll) {
+  const words = cue?.words;
+  if (!words?.length || wordIdx < 0) {
+    clearProseWordMark();
+    lastHitKey = "";
+    return;
+  }
+  if (wordIdx < lastWordIdx) proseCursor = 0;
+  let hitIdx = -1;
+  for (let i = wordIdx; i >= Math.max(0, wordIdx - 8); i--) {
+    if (words[i].length >= 4) { hitIdx = i; break; }
+  }
+  if (hitIdx < 0) return;
+  const entry = words[hitIdx];
+  const term = entry[3] === 1
+    ? entry[2].replace(/^[«"'(\s]+|[»"'),.:;؟!،؛\s]+$/g, "")
+    : String(entry[3]);
+  const hitKey = cue.sectionId + ":" + cue.start + ":" + hitIdx + ":" + term;
+  if (hitKey === lastHitKey && activeWordMark?.isConnected) return;
+  lastHitKey = hitKey;
+  clearProseWordMark();
+  if (!term) return;
+  const segs = [...viewer.querySelectorAll(".prose-seg.is-spoken")];
+  const roots = segs.length ? segs : [viewer.querySelector(".prose")].filter(Boolean);
+  const nodes = [];
+  let totalLen = 0;
+  for (const root of roots) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (!node.nodeValue.trim()) continue;
+      nodes.push({node, start: totalLen, len: node.nodeValue.length});
+      totalLen += node.nodeValue.length + 1;
+    }
+  }
+  const lead = /^[A-Za-z0-9]/.test(term) ? "(?<![A-Za-z0-9])" : "";
+  const trail = /[A-Za-z0-9]$/.test(term) ? "(?![A-Za-z0-9])" : "";
+  const re = new RegExp(lead + escRe(term) + trail, "i");
+  const searchFrom = Math.max(0, proseCursor - 45);
+  let found = null;
+  for (const pass of [searchFrom, 0]) {
+    for (const item of nodes) {
+      if (item.start + item.len < pass) continue;
+      const localFrom = Math.max(0, pass - item.start);
+      const sub = item.node.nodeValue.slice(localFrom);
+      const m = re.exec(sub);
+      if (m) {
+        found = {node: item.node, offset: localFrom + m.index, length: m[0].length, global: item.start + localFrom + m.index};
+        break;
+      }
+    }
+    if (found) break;
+  }
+  if (!found) return;
+  proseCursor = found.global + found.length;
+  const target = found.node.splitText(found.offset);
+  target.splitText(found.length);
+  const mark = document.createElement("mark");
+  mark.className = "word-hl";
+  mark.textContent = target.nodeValue;
+  target.parentNode.replaceChild(mark, target);
+  activeWordMark = mark;
+  const line = mark.closest("li, tr, p, h2, h3, h4, blockquote, pre");
+  if (line) {
+    line.classList.add("line-hl");
+    activeLineEl = line;
+  }
+  if (shouldScroll && (!main.contains(document.activeElement) || !document.activeElement.matches("input, textarea, select"))) {
+    const rect = mark.getBoundingClientRect();
+    const navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-height")) || 56;
+    const dockH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--audio-dock-height")) || 120;
+    if (rect.top < navH + 55 || rect.bottom > window.innerHeight - dockH - 55) {
+      const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+      mark.scrollIntoView({behavior, block: "center"});
+    }
+  }
+}
+function syncWordHighlight() {
+  if (!activeCue?.words?.length) return;
+  const pos = audioPosition();
+  const idx = findActiveWordIndex(activeCue.words, pos);
+  markKaraokeWord(audioTranscript, idx);
+  const viewer = $("#study-section");
+  if (!viewer) { lastWordIdx = idx; return; }
+  const cueHere = activeCue.sectionId === state.section ||
+    (studyAudioJump?.cue === activeCue && studyAudioJump.sectionId === state.section);
+  if (cueHere) {
+    const spoken = $("#study-audio-text");
+    if (spoken) markKaraokeWord(spoken, idx);
+    highlightProseTerm(viewer, activeCue, idx, !audio.paused && audioFollow.checked);
+  }
+  lastWordIdx = idx;
+}
 function audioPosition() {
   return pendingAudioTime ?? audio.currentTime;
 }
@@ -1057,10 +1209,16 @@ function renderStudyAudio() {
     (studyAudioJump?.cue === activeCue && studyAudioJump.sectionId === state.section));
   const playingHere = !audio.paused && Boolean(cueHere);
   viewer.classList.toggle("is-audio-active", playingHere);
-  $("#study-audio-caption").hidden = !playingHere;
-  if (playingHere) {
+  $("#study-audio-caption").hidden = !cueHere;
+  if (cueHere) {
     const spoken = $("#study-audio-text");
-    if (spoken.textContent !== activeCue.text) spoken.textContent = activeCue.text;
+    if (renderedCaptionCue !== activeCue) {
+      renderedCaptionCue = activeCue;
+      renderKaraokeWords(spoken, activeCue);
+    }
+  } else {
+    renderedCaptionCue = null;
+    clearProseWordMark();
   }
   const range = cueHere && activeCue.headings;
   let firstMatch = null;
@@ -1072,11 +1230,12 @@ function renderStudyAudio() {
     seg.classList.toggle("is-spoken-start", active && !firstMatch);
     if (active && !firstMatch) firstMatch = seg;
   });
+  if (cueHere) syncWordHighlight();
   if (playingHere && firstMatch && audioFollow.checked && activeCue !== scrolledCue) {
     if (!main.contains(document.activeElement) || !document.activeElement.matches("input, textarea, select")) {
       scrolledCue = activeCue;
       const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-      firstMatch.scrollIntoView({behavior, block: "center"});
+      (activeWordMark?.isConnected ? activeWordMark : firstMatch).scrollIntoView({behavior, block: "center"});
     }
   }
 }
@@ -1110,15 +1269,21 @@ function refreshAudio(follow = false) {
   if (cue !== activeCue) {
     activeCue = cue;
     studyAudioJump = null;
-    audioTranscript.textContent = cue?.text || "لا يوجد نص منطوق عند هذا الموضع.";
+    resetWordHighlight();
+    renderedDockCue = cue;
+    renderKaraokeWords(audioTranscript, cue);
     audioChip.hidden = !cue;
     if (cue) {
       audioChip.textContent = cue.sectionTitle;
       audioChip.href = "#study/" + cue.sectionId;
     }
     renderAudioLink();
+  } else if (cue && renderedDockCue !== cue) {
+    renderedDockCue = cue;
+    renderKaraokeWords(audioTranscript, cue);
   }
   renderStudyAudio();
+  if (activeCue && !$("#study-section")) syncWordHighlight();
   if (!cue) followedCue = null;
   if (follow && state.view === "study" && !audio.paused && audioFollow.checked && cue && cue !== followedCue) {
     // Keep the current field mounted while a learner is typing.
@@ -1179,6 +1344,13 @@ audio.addEventListener("timeupdate", () => {
 });
 for (const event of ["play", "pause", "seeked", "ended"]) {
   audio.addEventListener(event, () => {
+    if (event === "play") {
+      clearInterval(wordTicker);
+      wordTicker = setInterval(syncWordHighlight, 100);
+    } else if (event === "pause" || event === "ended") {
+      clearInterval(wordTicker);
+      wordTicker = null;
+    }
     refreshAudio(true);
     saveAudio();
   });

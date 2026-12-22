@@ -4,7 +4,7 @@
   --gold:#c48a1a; --line:#ddd7c8; --muted:#52645e; --soft:#edf3ec; --warm:#f7ecd4;
   --warm-ink:#6d4405; --field:#fffefa; --field-border:#a6aca2; --action:#0e4641;
   --hover:#175a52; --good:#19522a; --good-bg:#e0f0df; --bad:#82281f; --bad-bg:#fde6de;
-  --hl-bg:rgba(254,240,138,.58); --hl-bg-paused:rgba(254,240,138,.32); --hl-border:#eab308; --hl-badge-bg:#facc15; --hl-badge-ink:#1c1917; --hl-heading:#854d0e;
+  --hl-bg:rgba(254,240,138,.22); --hl-bg-paused:rgba(254,240,138,.12); --hl-line:rgba(254,240,138,.52); --hl-border:#eab308; --hl-badge-bg:#facc15; --hl-badge-ink:#1c1917; --hl-heading:#854d0e;
   --nav-height: 49px;
   --audio-dock-height: 0px;
   font-family:"Segoe UI",Tahoma,system-ui,sans-serif;
@@ -17,7 +17,7 @@
   --gold:#e5b24c; --line:#29373d; --muted:#a3b4b0; --soft:#1c2c2b; --warm:#2c2415;
   --warm-ink:#f4d186; --field:#121b1e; --field-border:#4e6966; --action:#166b63;
   --hover:#1d766d; --good:#b2dfbe; --good-bg:#1d362b; --bad:#ffb0a7; --bad-bg:#39211f;
-  --hl-bg:rgba(250,204,21,.16); --hl-bg-paused:rgba(250,204,21,.09); --hl-border:#facc15; --hl-badge-bg:#facc15; --hl-badge-ink:#111827; --hl-heading:#fde047;
+  --hl-bg:rgba(250,204,21,.05); --hl-bg-paused:rgba(250,204,21,.03); --hl-line:rgba(250,204,21,.15); --hl-border:#facc15; --hl-badge-bg:#facc15; --hl-badge-ink:#111827; --hl-heading:#fde047;
 }
 *, *::before, *::after { box-sizing:border-box }
 [hidden] { display:none!important }
@@ -201,6 +201,9 @@ dialog::backdrop { background:#0008 }
 .prose-seg.is-spoken-start::before { content:"🔊 بتشرح الجزء ده دلوقتي"; display:inline-block; margin-block-end:.45rem; padding:.12rem .62rem; border-radius:999px; background:var(--hl-badge-bg); color:var(--hl-badge-ink); font-size:.78rem; font-weight:750; line-height:1.5 }
 .prose-seg.is-spoken-start.is-paused::before { content:"⏸️ متوقف عند الجزء ده" }
 .prose-seg.is-spoken + hr { margin-block:.35rem; border-color:color-mix(in srgb,var(--hl-border) 30%,transparent) }
+.prose .line-hl { background:var(--hl-line); border-radius:6px; box-shadow:0 0 0 4px var(--hl-line); transition:background .18s ease }
+.prose mark.word-hl,.karaoke-w.is-now { background:#facc15; color:#111827; font-weight:750; border-radius:4px; padding:0 .22em; box-shadow:0 0 0 2px rgba(250,204,21,.48); transition:background .12s ease }
+.karaoke-w { display:inline; border-radius:4px; padding:0 .08em }
 .audio-caption {
   padding:.65rem .9rem; border-inline-start:3px solid var(--gold);
   background:var(--warm); color:var(--warm-ink); font-size:.92rem;
