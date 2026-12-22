@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 extracted_parts/
 nlm_sources/
+aistudio_scripts/
 .DS_Store
 Thumbs.db
 

@@ -167,6 +167,7 @@ function readState() {
     const raw = localStorage.getItem(storageKey);
     if (raw) {
       const parsed = JSON.parse(raw);
+      if (record(parsed) && parsed.version === 2 && !validateAudio(parsed.audio)) parsed.audio = defaults.audio;
       if (validated(parsed)) return migrate(parsed, defaults.audio);
       announce("تعذّر قراءة بيانات التقدم المحفوظة.");
     }
@@ -1108,6 +1109,8 @@ function setAudioPosition(trackId, seconds) {
   saveAudio();
 }
 function playAudio() {
+  audio.muted = false;
+  audio.volume = 1;
   if (audio.error) setAudioPosition(audioTrack.id, audioPosition());
   audio.play().catch(error => {
     if (error.name === "AbortError") return;
@@ -1199,7 +1202,8 @@ function restoreAudio() {
   audio.playbackRate = playbackRate;
   audioFollow.checked = autoFollow;
   setAudioCollapsed(collapsed);
-  setAudioPosition(trackId ?? audioTracks[0].id, trackId ? currentTime : 0);
+  const validTrackId = trackId && trackById.has(trackId) ? trackId : audioTracks[0].id;
+  setAudioPosition(validTrackId, validTrackId === trackId ? currentTime : 0);
 }
 restoreAudio();
 dock.hidden = !audioTracks.length;
