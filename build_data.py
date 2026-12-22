@@ -156,6 +156,11 @@ def build() -> None:
             section = sections[cue["sectionId"]]
             if not 0 <= cue["start"] < cue["end"] <= track["duration"]:
                 raise ValueError(f"{track['id']}: invalid cue time for {section['id']}")
+            if "headings" in cue:
+                h_count = len(re.findall(r"<h[23]\b", section["html"]))
+                lo, hi = cue["headings"]
+                if not (0 <= lo <= hi < h_count):
+                    raise ValueError(f"{track['id']}: invalid headings {cue['headings']} for {section['id']} ({h_count} headings)")
             cue["sectionTitle"] = section["title"]
             section.setdefault("audioCue", dict(trackId=track["id"], start=cue["start"]))
 

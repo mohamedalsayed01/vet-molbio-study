@@ -282,8 +282,28 @@ function study() {
     '</div></article><section class="card stack tight"><label for="study-notes"><strong>ملاحظاتي على هذا القسم</strong></label>' +
     '<textarea id="study-notes" maxlength="10000" placeholder="اكتب ملاحظتك هنا...">\n' + esc(state.notes[section.id] || "") +
     '</textarea><small id="note-status">تُحفظ ملاحظاتك أثناء الكتابة.</small></section></div></div>';
+  segmentProse();
+  scrolledCue = null;
   renderRail();
   renderStudyAudio();
+}
+function segmentProse() {
+  const prose = $("#study-section .prose");
+  if (!prose) return;
+  let seg = null, idx = 0;
+  for (const node of [...prose.children]) {
+    if (node.tagName === "H2" || node.tagName === "H3") {
+      seg = document.createElement("div");
+      seg.className = "prose-seg";
+      seg.dataset.h = String(idx++);
+      prose.insertBefore(seg, node);
+      seg.appendChild(node);
+    } else if (node.tagName === "HR") {
+      seg = null;
+    } else if (seg) {
+      seg.appendChild(node);
+    }
+  }
 }
 function renderRail() {
   const active = sectionById.get(state.section);
@@ -832,6 +852,7 @@ main.addEventListener("click", event => {
     renderRail();
   } else if (button.id === "study-listen") {
     const {trackId, start} = sectionById.get(state.section).audioCue;
+    scrolledCue = null;
     setAudioPosition(trackId, start);
     followedCue = activeCue;
     studyAudioJump = {sectionId: state.section, cue: activeCue};
@@ -1001,6 +1022,7 @@ let audioTrack;
 let pendingAudioTime = null;
 let activeCue = null;
 let followedCue = null;
+let scrolledCue = null;
 let studyAudioJump = null;
 let lastAudioSave = 0;
 function audioPosition() {
@@ -1031,13 +1053,31 @@ function renderAudioLink() {
 function renderStudyAudio() {
   const viewer = $("#study-section");
   if (!viewer) return;
-  const playingHere = !audio.paused && activeCue && (activeCue.sectionId === state.section ||
+  const cueHere = activeCue && (activeCue.sectionId === state.section ||
     (studyAudioJump?.cue === activeCue && studyAudioJump.sectionId === state.section));
+  const playingHere = !audio.paused && Boolean(cueHere);
   viewer.classList.toggle("is-audio-active", playingHere);
   $("#study-audio-caption").hidden = !playingHere;
   if (playingHere) {
     const spoken = $("#study-audio-text");
     if (spoken.textContent !== activeCue.text) spoken.textContent = activeCue.text;
+  }
+  const range = cueHere && activeCue.headings;
+  let firstMatch = null;
+  viewer.querySelectorAll(".prose-seg").forEach(seg => {
+    const idx = Number(seg.dataset.h);
+    const active = Boolean(range && idx >= range[0] && idx <= range[1]);
+    seg.classList.toggle("is-spoken", active);
+    seg.classList.toggle("is-paused", active && audio.paused);
+    seg.classList.toggle("is-spoken-start", active && !firstMatch);
+    if (active && !firstMatch) firstMatch = seg;
+  });
+  if (playingHere && firstMatch && audioFollow.checked && activeCue !== scrolledCue) {
+    if (!main.contains(document.activeElement) || !document.activeElement.matches("input, textarea, select")) {
+      scrolledCue = activeCue;
+      const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+      firstMatch.scrollIntoView({behavior, block: "center"});
+    }
   }
 }
 function showAudioSection(sectionId) {
@@ -1051,7 +1091,8 @@ function showAudioSection(sectionId) {
     route(false);
   }
   const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-  $("#study-section").scrollIntoView({behavior, block: "start"});
+  const target = $("#study-section .prose-seg.is-spoken-start") || $("#study-section");
+  target.scrollIntoView({behavior, block: target.id === "study-section" ? "start" : "center"});
 }
 function refreshAudio(follow = false) {
   const position = audioPosition();
