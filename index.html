@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1517">
+  <title>البيولوجيا الجزيئية — Molecular Biology</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='8' fill='%23166b63'/%3E%3Cpath d='M6 2c0 10 12 10 12 20M18 2C18 12 6 12 6 22M7 5h10M9 9h6M9 15h6M7 19h10' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">تخطّ إلى المحتوى</a>
+  <header class="masthead">
+    <div class="wrap hero">
+      <a class="brand" href="#dashboard">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2c0 10 12 10 12 20M18 2C18 12 6 12 6 22M7 5h10M9 9h6M9 15h6M7 19h10"/></svg></span>
+        <span><strong>البيولوجيا الجزيئية — Molecular Biology</strong><small>جزء د. شيماء وجزء د. أمنية (1 و 2) — شرح كامل من الصفر + امتحانات بالإنجليزي + صوت متزامن</small></span>
+      </a>
+      <div class="hero-right">
+        <div class="prog-inline"><progress id="overall-bar" aria-label="تقدم المذاكرة" value="0" max="1"></progress><bdi id="overall-count">٠٪</bdi></div>
+        <label class="sr-only" for="theme">المظهر</label>
+        <select id="theme"><option value="dark">داكن</option><option value="light">فاتح</option><option value="system">حسب الجهاز</option></select>
+        <button id="backup" type="button">نسخة احتياطية</button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-band"><nav class="wrap tabs" aria-label="التنقل الرئيسي">
+    <a href="#dashboard" data-tab="dashboard" aria-current="page">الرئيسية</a>
+    <a href="#study" data-tab="study">المذاكرة</a>
+    <a href="#questions" data-tab="questions">بنك الأسئلة</a>
+    <a href="#cards" data-tab="cards">بطاقات المراجعة</a>
+    <a href="#exams" data-tab="exams">الامتحانات</a>
+    <a href="#syllabus" data-tab="syllabus">معادلات Illustrate والقاموس</a>
+  </nav></div>
+  <div id="notification" class="wrap" role="status" hidden></div>
+  <main id="main" class="wrap" tabindex="-1"><p>جارٍ تحميل مادة المذاكرة…</p></main>
+  <section id="audio-dock" aria-label="مشغل الشرح الصوتي" hidden>
+    <div class="audio-panel wrap">
+      <div class="audio-header row">
+        <button id="audio-play" class="primary" type="button">تشغيل</button>
+        <label class="sr-only" for="audio-track">التسجيل</label>
+        <select id="audio-track"></select>
+        <a id="audio-open-section" class="button" href="#study" hidden>افتح القسم المتزامن</a>
+        <button id="audio-collapse" type="button" aria-controls="audio-details" aria-expanded="true">تصغير المشغل</button>
+      </div>
+      <div id="audio-details">
+        <div class="audio-controls row">
+          <div class="row audio-transport">
+            <button id="audio-back" type="button" aria-label="رجوع ١٠ ثوانٍ"><bdi dir="ltr">−١٠</bdi> ث</button>
+            <button id="audio-forward" type="button" aria-label="تقديم ١٠ ثوانٍ"><bdi dir="ltr">+١٠</bdi> ث</button>
+            <label class="sr-only" for="audio-speed">سرعة التشغيل</label>
+            <select id="audio-speed" dir="ltr">
+              <option value="0.75">0.75x</option><option value="1" selected>1x</option>
+              <option value="1.25">1.25x</option><option value="1.5">1.5x</option>
+              <option value="1.75">1.75x</option><option value="2">2x</option>
+            </select>
+          </div>
+          <div class="audio-progress">
+            <label class="sr-only" for="audio-seek">موضع التشغيل</label>
+            <input id="audio-seek" type="range" dir="ltr" min="0" max="0" value="0" step="0.1">
+            <bdi id="audio-time" dir="ltr">00:00 / 00:00</bdi>
+          </div>
+          <label class="audio-follow"><input id="audio-follow" type="checkbox" checked> تزامن تلقائي (انتقال مع الشرح)</label>
+        </div>
+        <div class="audio-transcript">
+          <p id="audio-transcript-text">شغّل التسجيل لعرض النص المتزامن.</p>
+          <a id="audio-section-chip" class="button" href="#study" hidden></a>
+        </div>
+      </div>
+      <p id="audio-error" role="status" hidden></p>
+    </div>
+    <audio id="course-audio" preload="metadata"></audio>
+  </section>
+  <dialog id="slide-lightbox" aria-label="عرض الشريحة">
+    <div class="row spread">
+      <button id="slide-prev">السابق</button>
+      <bdi id="slide-count" aria-live="polite"></bdi>
+      <button id="slide-next">التالي</button>
+      <button id="slide-zoom" aria-pressed="false">تكبير</button>
+      <form method="dialog"><button autofocus>إغلاق</button></form>
+    </div>
+    <div class="slide-frame" dir="ltr"><img id="slide-image" alt=""></div>
+  </dialog>
+  <dialog id="data-dialog" aria-labelledby="data-title">
+    <div class="stack">
+      <div class="row spread"><h2 id="data-title">نسخة احتياطية</h2><form method="dialog"><button>إغلاق</button></form></div>
+      <p class="muted">تضم النسخة تقدّم المذاكرة والملاحظات والعلامات ونتائج التدريب.</p>
+      <div class="row"><button id="export" class="primary" type="button">تصدير JSON</button><button id="import" type="button">استيراد JSON</button></div>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+      <div id="import-confirm" class="callout stack" hidden>
+        <p>سيحل تقدم النسخة المستوردة محل التقدم الحالي في هذا المتصفح.</p>
+        <button class="primary" id="apply-import" type="button">تأكيد الاستيراد</button>
+      </div>
+      <p id="backup-status" role="status" hidden></p>
+    </div>
+  </dialog>
+  <noscript><p class="wrap">فعّل JavaScript لاستخدام التطبيق.</p></noscript>
+</body>
+</html>

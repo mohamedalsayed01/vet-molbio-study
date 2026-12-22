@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "q-001",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 1)",
+    "prompt": "Nucleoproteins are conjugated proteins composed of nucleic acids (prosthetic group) combined with which type of simple basic proteins?",
+    "options": [
+      "Albumins and globulins",
+      "Histones and protamines",
+      "Collagens and elastins",
+      "Keratins and mucins"
+    ],
+    "answer": "Histones and protamines",
+    "explanation": "Nucleoproteins consist of a non-protein prosthetic group (DNA or RNA) bound to simple basic proteins (histones or protamines) and are easily isolated from yeast or thymus gland (Ch.1 p. 1). (البروتينات النووية بتتكون من حمض نووي + بروتينات قاعدية بسيطة زي الهستونات والبروتامينات)."
+  },
+  {
+    "id": "q-002",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (pp. 3 & 8)",
+    "prompt": "In a nucleoside, carbon C1' of the pentose sugar is attached via an N-glycosidic bond to which ring nitrogen atoms?",
+    "options": [
+      "N1 of purines or N9 of pyrimidines",
+      "N9 of purines or N1 of pyrimidines",
+      "N7 of purines or N3 of pyrimidines",
+      "N3 of purines or N4 of pyrimidines"
+    ],
+    "answer": "N9 of purines or N1 of pyrimidines",
+    "explanation": "C1' of β-ribose or β-deoxyribose forms an N-glycosidic linkage with N9 of a purine base or N1 of a pyrimidine base (Ch.1 p. 8). (الرابطة الـ N-glycosidic بتربط C1 للسكر بـ N9 في البيورين و N1 في البيريميدين)."
+  },
+  {
+    "id": "q-003",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 3)",
+    "prompt": "What is the exact chemical name of Guanine?",
+    "options": [
+      "6-aminopurine",
+      "2-amino-6-oxypurine",
+      "2-oxy-4-aminopyrimidine",
+      "2,4-dioxy-5-methylpyrimidine"
+    ],
+    "answer": "2-amino-6-oxypurine",
+    "explanation": "Guanine is 2-amino-6-oxypurine, whereas Adenine is 6-aminopurine, Cytosine is 2-oxy-4-aminopyrimidine, and Thymine is 2,4-dioxy-5-methylpyrimidine (Ch.1 pp. 3 & 6). (الجوانين 2-amino-6-oxypurine، أما الأدينين 6-aminopurine)."
+  },
+  {
+    "id": "q-004",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 4)",
+    "prompt": "Which of the following correctly matches a naturally occurring methyl xanthine with its chemical structure and dietary source?",
+    "options": [
+      "Caffeine — 1,3-dimethyl xanthine found in tea",
+      "Theobromine — 3,7-dimethyl xanthine found in cocoa",
+      "Theophylline — 1,3,7-trimethyl xanthine found in coffee",
+      "Theobromine — 1,3,7-trimethyl xanthine found in tea"
+    ],
+    "answer": "Theobromine — 3,7-dimethyl xanthine found in cocoa",
+    "explanation": "Caffeine is 1,3,7-trimethyl xanthine (coffee), Theobromine is 3,7-dimethyl xanthine (cocoa), and Theophylline is 1,3-dimethyl xanthine (tea) (Ch.1 p. 4). (الكافيين 1,3,7 قهوة، الثيوبرومين 3,7 كاكاو، الثيوفيلين 1,3 شاي)."
+  },
+  {
+    "id": "q-005",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 6)",
+    "prompt": "Which purine nucleotide derivative serves as the physiological sulfur donor in the body?",
+    "options": [
+      "S-adenosyl methionine (SAM)",
+      "3'-phosphoadenosine-5'-phosphosulfate (PAPS)",
+      "6-Mercaptopurine",
+      "Cyclic AMP (cAMP)"
+    ],
+    "answer": "3'-phosphoadenosine-5'-phosphosulfate (PAPS)",
+    "explanation": "PAPS (3'-phosphoadenosine-5'-phosphosulfate) is the biological sulfur donor, whereas S-adenosyl methionine (SAM) is the methyl donor and 6-mercaptopurine is a synthetic anticancer drug (Ch.1 p. 6). (الـ PAPS مانح للكبريت، بينما الـ SAM مانح للميثيل)."
+  },
+  {
+    "id": "q-006",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 8)",
+    "prompt": "Which pyrimidine nucleotide intermediate is specifically required for the synthesis of phosphatidyl choline and sphingomyelin?",
+    "options": [
+      "UDP-glucose",
+      "CDP-choline",
+      "UTP",
+      "Alloxan"
+    ],
+    "answer": "CDP-choline",
+    "explanation": "CDP-choline is a pyrimidine intermediate in lipid metabolism (phosphatidyl choline and sphingomyelin synthesis), whereas UDP-glucose acts in carbohydrate metabolism (glycogen, lactose, glucuronic acid) (Ch.1 p. 8). (الـ CDP-choline للدهون، والـ UDP-glucose للكربوهيدرات)."
+  },
+  {
+    "id": "q-007",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 8)",
+    "prompt": "Which synthetic pyrimidine derivative (2,4,5,6-tetraoxypyrimidine) is used to induce experimental diabetes in laboratory animals?",
+    "options": [
+      "Thiouracil",
+      "5-Fluorouracil",
+      "Alloxan",
+      "6-Mercaptopurine"
+    ],
+    "answer": "Alloxan",
+    "explanation": "Alloxan produces experimental diabetes in animals; thiouracil treats hyperthyroidism; 5-fluorouracil and 6-mercaptopurine are anticancer agents (Ch.1 p. 8). (الألوكسان يسبب سكر تجريبي، الثيوراسيل لفرط الدرقية، و5-FU للسرطان)."
+  },
+  {
+    "id": "q-008",
+    "unit": "u1",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.1 (p. 9)",
+    "prompt": "Why are nucleotides acidic in nature, and how are adjacent nucleotides linked in a polynucleotide chain?",
+    "options": [
+      "Due to the nitrogenous base; linked via C2'–C4' ester bonds",
+      "Due to phosphoric acid at C5' and/or C3'; linked by esterification of phosphoric acid to the C3'-OH of the adjacent pentose",
+      "Due to the pentose ring oxygen; linked via C1'–C5' glycosidic bonds",
+      "Due to amino groups on purines; linked via peptide bonds"
+    ],
+    "answer": "Due to phosphoric acid at C5' and/or C3'; linked by esterification of phosphoric acid to the C3'-OH of the adjacent pentose",
+    "explanation": "Nucleotides are acidic because of phosphoric acid attached to C5' and/or C3' of pentose, and polynucleotides form by esterification of each nucleotide's phosphate to the C3'-OH of the adjacent pentose (Ch.1 p. 9). (النيوكليوتيدات حمضية بسبب حمض الفوسفوريك، وترتبط بروابط فوسفودايإستر بين C5 و C3)."
+  },
+  {
+    "id": "q-009",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 11–13)",
+    "prompt": "During gastrointestinal digestion of nucleoproteins, what is the role of gastric pepsin and what is the metabolic fate of absorbed pentose sugars?",
+    "options": [
+      "Pepsin hydrolyzes DNA to oligonucleotides; pentoses are reused for new nucleic acid synthesis",
+      "Pepsin removes part of the protein forming nuclein; absorbed pentoses are not reused for nucleic acids and are excreted in urine",
+      "Pepsin acts in the mouth at pH 8; pentoses are converted directly into purine rings",
+      "Pepsin converts nucleosides into free bases; pentoses are stored as glycogen"
+    ],
+    "answer": "Pepsin removes part of the protein forming nuclein; absorbed pentoses are not reused for nucleic acids and are excreted in urine",
+    "explanation": "No digestion occurs in the mouth. In the stomach, pepsin converts nucleoprotein into nuclein + protein fraction. After intestinal digestion and portal absorption, dietary pentoses are not reused to synthesize nucleic acids and are excreted in urine (Ch.2 pp. 11–13). (البيبسين يحول النيوكليوبروتين لنيوكليين، والسكريات الخماسية الممتصة لا تُستخدم في تصنيع أحماض نووية جديدة وتُفرز في البول)."
+  },
+  {
+    "id": "q-010",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 12–13)",
+    "prompt": "Which enzyme group of succus entericus (from glands of Brunner and Lieberkühn at pH 8.6) hydrolyzes mononucleotides into mononucleosides by removing phosphate?",
+    "options": [
+      "Pancreatic ribonuclease",
+      "Phosphodiesterases",
+      "Phosphatases (Nucleotidases)",
+      "Trypsin"
+    ],
+    "answer": "Phosphatases (Nucleotidases)",
+    "explanation": "Phosphodiesterases cleave oligonucleotides to mononucleotides; phosphatases (nucleotidases) remove phosphate to yield mononucleosides; nucleosidases in intestinal mucosa split nucleosides into base + pentose (Ch.2 pp. 12–13). (الفوسفاتيز/نيوكليوتيديز يشيل الفوسفات ويحول المونونيوكليوتيد إلى مونونيوكليوسيد)."
+  },
+  {
+    "id": "q-011",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 14)",
+    "prompt": "In de novo purine ring biosynthesis, which atoms are contributed by glycine and which by the amide nitrogen of glutamine?",
+    "options": [
+      "Glycine contributes C4, C5, and N7; glutamine contributes N3 and N9",
+      "Glycine contributes N1 and C6; glutamine contributes C2 and C8",
+      "Glycine contributes N3 and N9; glutamine contributes C4, C5, and N7",
+      "Glycine contributes C2 and C8; glutamine contributes N1 and C6"
+    ],
+    "answer": "Glycine contributes C4, C5, and N7; glutamine contributes N3 and N9",
+    "explanation": "Purine ring atom origins: Glycine → C4, C5, N7; Glutamine amide → N3, N9; Aspartate → N1; Respiratory CO₂ (biotin) → C6; THF derivatives (folinic acid) → C2 and C8 (Ch.2 p. 14). (الجلايسين يدي C4, C5, N7، والجلوتامين يدي N3, N9، والأسبارتات N1، وCO2 يدي C6، والفوليك C2, C8)."
+  },
+  {
+    "id": "q-012",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 15)",
+    "prompt": "What are the exact products of the first two steps of de novo purine biosynthesis catalyzed by PRPP synthase and PRPP glutamyl amidotransferase?",
+    "options": [
+      "Step 1 yields PRPP + AMP; Step 2 yields 5-phospho-β-D-ribosylamine + Glutamate + PPi",
+      "Step 1 yields PRPP + ADP; Step 2 yields carbamoyl phosphate + Pi",
+      "Step 1 yields IMP + PPi; Step 2 yields glycinamide ribosyl-5-phosphate + AMP",
+      "Step 1 yields ribose-1-phosphate + AMP; Step 2 yields orotic acid + Glutamate"
+    ],
+    "answer": "Step 1 yields PRPP + AMP; Step 2 yields 5-phospho-β-D-ribosylamine + Glutamate + PPi",
+    "explanation": "Handwritten high-yield note ('أول معادلتين', p. 15): Step 1: Ribose-5-P + ATP → PRPP + AMP (PRPP synthase, Mg²⁺). Step 2: PRPP + Glutamine + H₂O → 5-Phospho-β-D-ribosylamine + Glutamate + PPi (PRPP glutamyl amidotransferase). (أول معادلتين مهمين جداً: الأولى بتطلع AMP مش ADP، والتانية بتدي 5-phosphoribosylamine + جلوتامات + PPi)."
+  },
+  {
+    "id": "q-013",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 16 & 19)",
+    "prompt": "During the conversion of IMP to AMP and GMP, which energy donor and nitrogen donor are required for AMP synthesis?",
+    "options": [
+      "ATP as energy source and Glutamine as nitrogen donor",
+      "GTP as energy source and Aspartate as nitrogen donor",
+      "NAD⁺ as energy source and Glycine as nitrogen donor",
+      "UTP as energy source and Aspartate as nitrogen donor"
+    ],
+    "answer": "GTP as energy source and Aspartate as nitrogen donor",
+    "explanation": "IMP → AMPS → AMP uses Aspartate + GTP (adenylosuccinate synthase, then adenylosuccinase releasing fumarate). Conversely, IMP → XMP → GMP uses NAD⁺ (IMP dehydrogenase), then Glutamine + ATP (transamidinase) (Ch.2 pp. 16 & 19). (تصنيع AMP يحتاج GTP وأسبارتات، وتصنيع GMP يحتاج ATP وجلوتامين)."
+  },
+  {
+    "id": "q-014",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 17)",
+    "prompt": "Which tissues rely heavily on the purine salvage pathway because they are deficient in de novo purine synthesis enzymes (such as glutamine PRPP amidotransferase)?",
+    "options": [
+      "Liver and intestinal mucosa",
+      "Brain cells, RBCs, and WBCs",
+      "Skeletal muscle and adipose tissue",
+      "Pancreatic acini and renal tubules"
+    ],
+    "answer": "Brain cells, RBCs, and WBCs",
+    "explanation": "Brain cells, RBCs, and WBCs lack de novo purine synthesis enzymes (underlined in Dr. Shaimaa Ch.2 p. 17) and therefore salvage preformed purine bases from the liver or cellular turnover using PRPP via APRT and HGPRT. (المخ وكرات الدم الحمراء والبيضاء بتعتمد على الـ Salvage pathway لنقص إنزيمات التصنيع من الصفر)."
+  },
+  {
+    "id": "q-015",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 17–18)",
+    "prompt": "Which allosteric feedback regulators inhibit PRPP synthase versus PRPP glutamyl amidotransferase in de novo purine synthesis?",
+    "options": [
+      "PRPP synthase is inhibited by AMP, ADP, GMP, and GDP; PRPP glutamyl amidotransferase is inhibited by AMP and GMP",
+      "PRPP synthase is inhibited only by CTP; PRPP glutamyl amidotransferase is inhibited only by UMP",
+      "PRPP synthase is activated by GMP; PRPP glutamyl amidotransferase is activated by AMP",
+      "Both enzymes are inhibited exclusively by uric acid and allantoin"
+    ],
+    "answer": "PRPP synthase is inhibited by AMP, ADP, GMP, and GDP; PRPP glutamyl amidotransferase is inhibited by AMP and GMP",
+    "explanation": "PRPP synthase is allosterically inhibited by AMP, ADP, GMP, and GDP, while PRPP glutamyl amidotransferase is allosterically inhibited by AMP and GMP (Ch.2 pp. 17–18). (الـ PRPP synthase بيتثبط بـ AMP/ADP/GMP/GDP، والـ amidotransferase بيتثبط بـ AMP و GMP)."
+  },
+  {
+    "id": "q-016",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 18)",
+    "prompt": "How do the purine synthesis inhibitors Azaserine and Methotrexate exert their inhibitory effects?",
+    "options": [
+      "Azaserine inhibits xanthine oxidase; Methotrexate inhibits HGPRT",
+      "Azaserine (glutamine analog) inhibits PRPP glutamyl amidotransferase; Methotrexate (folic acid analog) competitively inhibits reduction of DHFA to THFA",
+      "Azaserine inhibits ribonucleotide reductase; Methotrexate inhibits CPS-II",
+      "Azaserine inhibits thymidylate synthase; Methotrexate inhibits APRT"
+    ],
+    "answer": "Azaserine (glutamine analog) inhibits PRPP glutamyl amidotransferase; Methotrexate (folic acid analog) competitively inhibits reduction of DHFA to THFA",
+    "explanation": "Azaserine is a glutamine analog that inhibits PRPP glutamyl amidotransferase, while folic acid analogs (Methotrexate and Trimethoprim) competitively block reduction of dihydrofolic acid (DHFA) to tetrahydrofolic acid (THFA), limiting C2/C8 donation (Ch.2 p. 18). (الأزاسيرين شبه الجلوتامين ويثبط الـ amidotransferase، والميثوتريكسات والتريميثوبريم شبه الفوليك ويمنعوا تحويل DHFA لـ THFA)."
+  },
+  {
+    "id": "q-017",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 19)",
+    "prompt": "In the conversion of ribonucleotides to deoxyribonucleotides, ribonucleotides MUST be in which phosphorylation state, and which enzyme catalyzes the reduction?",
+    "options": [
+      "Monophosphate form (NMP); catalyzed by nucleoside kinase",
+      "Diphosphate form (NDP); catalyzed by ribonucleotide reductase",
+      "Triphosphate form (NTP); catalyzed by DNA polymerase III",
+      "Free nucleoside form; catalyzed by purine nucleoside phosphorylase"
+    ],
+    "answer": "Diphosphate form (NDP); catalyzed by ribonucleotide reductase",
+    "explanation": "Deoxyribonucleotides are formed only by reduction of ribonucleoside diphosphates (NDPs → 2'-dNDPs) via ribonucleotide reductase, coupled to reduced thioredoxin (Ch.2 p. 19). (التحويل لـ deoxy بيحصل فقط على صورة diphosphate وبإنزيم ribonucleotide reductase)."
+  },
+  {
+    "id": "q-018",
+    "unit": "u2",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 19)",
+    "prompt": "Which statement accurately describes thioredoxin and its regeneration during deoxyribonucleotide formation?",
+    "options": [
+      "A small protein containing 2 cysteine residues (2 –SH groups) acting as a hydrogen carrier; regenerated by thioredoxin reductase using NADPH + H⁺",
+      "A heme-containing enzyme regenerated by FADH₂ in mitochondria",
+      "A folate coenzyme regenerated by NADH in the nucleus",
+      "A phosphorylated sugar carrier regenerated by ATP hydrolysis"
+    ],
+    "answer": "A small protein containing 2 cysteine residues (2 –SH groups) acting as a hydrogen carrier; regenerated by thioredoxin reductase using NADPH + H⁺",
+    "explanation": "Thioredoxin is a small protein with 2 cysteine residues (2 –SH groups that form a disulfide bond when oxidized) acting as hydrogen carrier; oxidized thioredoxin is reduced back by thioredoxin reductase using NADPH + H⁺ (Ch.2 p. 19). (الثيوريدوكسين بروتين صغير فيه 2 سيستين شغال حامل للهيدروجين، وبيرجع يختزل تاني بـ thioredoxin reductase و NADPH)."
+  },
+  {
+    "id": "q-019",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 20–21)",
+    "prompt": "Which enzyme catalyzes BOTH the oxidation of hypoxanthine to xanthine AND the oxidation of xanthine to uric acid (producing H₂O₂)?",
+    "options": [
+      "Adenosine deaminase",
+      "Guanase",
+      "Xanthine oxidase",
+      "Uricase"
+    ],
+    "answer": "Xanthine oxidase",
+    "explanation": "Xanthine oxidase (in liver, kidney, and intestines) oxidizes both hypoxanthine → xanthine and xanthine → uric acid using O₂ + H₂O and producing H₂O₂; uricase further oxidizes uric acid to highly soluble allantoin (Ch.2 pp. 20–21). (إنزيم Xanthine oxidase بيحول الهايبوزانثين لزانثين ثم لحمض البوليك)."
+  },
+  {
+    "id": "q-020",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 20)",
+    "prompt": "Regarding uric acid solubility and urinary excretion, which statement is TRUE?",
+    "options": [
+      "Uric acid is soluble in acidic pH and precipitates in alkaline pH",
+      "Uric acid is soluble in alkaline pH and precipitates in acidic pH; stones can be reduced by alkalinizing urine",
+      "99% of uric acid is produced by intestinal bacteria from dietary purines",
+      "Normal daily urinary uric acid is 7 g/day, 100% from endogenous sources"
+    ],
+    "answer": "Uric acid is soluble in alkaline pH and precipitates in acidic pH; stones can be reduced by alkalinizing urine",
+    "explanation": "Uric acid (as monosodium urate in body fluids) is soluble in alkaline pH and precipitates as crystals in acidic pH; alkalinizing urine reduces urate stones. 99% comes from liver purine catabolism (1% intestinal bacteria), and urine excretion is 0.7 g/day (50% exogenous, 50% endogenous) (Ch.2 p. 20). (حمض البوليك يذوب في الوسط القلوي ويترسب في الحامضي، لذلك قلوية البول تقلل الحصوات)."
+  },
+  {
+    "id": "q-021",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 22)",
+    "prompt": "How does glucose-6-phosphatase deficiency (Von Gierke's disease) cause primary gout?",
+    "options": [
+      "It directly blocks renal excretion of monosodium urate",
+      "Accumulated glucose-6-phosphate activates the HMP shunt → ↑ ribose-5-phosphate → ↑ PRPP → ↑ purine synthesis and catabolism",
+      "It inhibits xanthine oxidase, causing hypoxanthine crystals in joints",
+      "It destroys the HGPRT enzyme in red blood cells"
+    ],
+    "answer": "Accumulated glucose-6-phosphate activates the HMP shunt → ↑ ribose-5-phosphate → ↑ PRPP → ↑ purine synthesis and catabolism",
+    "explanation": "In Von Gierke's disease (decreased glucose-6-phosphatase), accumulated glucose-6-phosphate enters the HMP shunt, increasing ribose-5-phosphate and PRPP, which drives excess purine synthesis and uric acid production (Ch.2 p. 22). (في مرض Von Gierke، تراكم G6P ينشط HMP shunt فيزود R5P و PRPP وتصنيع البيورين وحمض البوليك)."
+  },
+  {
+    "id": "q-022",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 22–24)",
+    "prompt": "Which enzyme deficiency causes Lesch-Nyhan syndrome, and what are its three classic clinical manifestations?",
+    "options": [
+      "APRT deficiency; causing xanthinuria, anemia, and growth retardation",
+      "HGPRTase deficiency; causing hyperuricemia/gout, neurological disorders, and uric acid renal stones",
+      "Xanthine oxidase deficiency; causing hypouricemia, xanthinuria, and ear tophi",
+      "OMP decarboxylase deficiency; causing orotic aciduria, anemia, and mental retardation"
+    ],
+    "answer": "HGPRTase deficiency; causing hyperuricemia/gout, neurological disorders, and uric acid renal stones",
+    "explanation": "Lesch-Nyhan syndrome is caused by HGPRTase deficiency, which blocks purine salvage and raises PRPP levels, resulting in hyperuricemia/gout, neurological disorders, and uric acid renal stones (Ch.2 pp. 22–24). (متلازمة Lesch-Nyhan سببها نقص HGPRT وتتميز بنقرس واضطرابات عصبية وحصوات يوريك)."
+  },
+  {
+    "id": "q-023",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 23)",
+    "prompt": "What is the mechanism of action of Colchicine in treating acute gouty arthritis?",
+    "options": [
+      "It competitively inhibits xanthine oxidase to stop uric acid formation",
+      "It inhibits phagocytosis of urate crystals by WBCs, thereby preventing release of chemotactic inflammatory substances",
+      "It converts uric acid into water-soluble allantoin",
+      "It blocks PRPP synthase in the liver"
+    ],
+    "answer": "It inhibits phagocytosis of urate crystals by WBCs, thereby preventing release of chemotactic inflammatory substances",
+    "explanation": "Colchicine treats acute gout by inhibiting phagocytosis of sodium urate crystals by leukocytes (WBCs), stopping the release of chemotactic substances; Allopurinol (Zyloric) inhibits uric acid synthesis (Ch.2 p. 23). (الكولشيسين يمنع بلعمة كرات الدم البيضاء لكريستالات اليورات فيوقف الالتهاب الحاد)."
+  },
+  {
+    "id": "q-024",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (p. 24)",
+    "prompt": "Hypouricemia (blood uric acid < 2 mg/dl) accompanied by Xanthinuria is caused by decreased activity of which enzyme?",
+    "options": [
+      "PRPP synthase",
+      "Xanthine oxidase",
+      "Adenosine deaminase",
+      "Dihydropyrimidine dehydrogenase"
+    ],
+    "answer": "Xanthine oxidase",
+    "explanation": "Decreased xanthine oxidase activity prevents conversion of hypoxanthine and xanthine to uric acid, causing hypouricemia (< 2 mg/dl) and excess urinary excretion of xanthine and hypoxanthine (xanthinuria) (Ch.2 p. 24). (نقص Xanthine oxidase يسبب نقص حمض البوليك في الدم وزيادة إفراز الزانثين في البول)."
+  },
+  {
+    "id": "q-025",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 25 & 27)",
+    "prompt": "Which set of properties accurately characterizes Carbamoyl Phosphate Synthase II (CPS-II) compared with CPS-I?",
+    "options": [
+      "Mitochondrial, urea cycle, uses glutamic acid (NH₃), requires N-acetylglutamic acid",
+      "Cytosolic, pyrimidine synthesis, uses glutamine as NH₃ donor, does NOT require N-acetylglutamic acid",
+      "Cytosolic, urea cycle, uses aspartate as NH₃ donor, requires biotin",
+      "Mitochondrial, pyrimidine synthesis, uses glutamine, requires N-acetylglutamic acid"
+    ],
+    "answer": "Cytosolic, pyrimidine synthesis, uses glutamine as NH₃ donor, does NOT require N-acetylglutamic acid",
+    "explanation": "CPS-II is cytosolic, functions in pyrimidine synthesis, uses glutamine as nitrogen donor, and does NOT need N-acetylglutamic acid (whereas CPS-I is mitochondrial, starts the urea cycle, uses glutamic acid/NH₃, and requires N-acetylglutamic acid) (Ch.2 pp. 25 & 27). (CPS-II في السيتوسول للبيريميدين، يأخذ من الجلوتامين ولا يحتاج NAG؛ عكس CPS-I تماماً)."
+  },
+  {
+    "id": "q-026",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 26–27)",
+    "prompt": "In pyrimidine biosynthesis, which enzyme is the pacemaker (regulatory) enzyme, and how is it allosterically controlled?",
+    "options": [
+      "Orotate phosphoribosyltransferase — inhibited by UMP and activated by GTP",
+      "Aspartate transcarbamoylase — inhibited by CTP and activated by ATP",
+      "Thymidylate synthase — inhibited by ATP and activated by CTP",
+      "Dihydroorotase — inhibited by orotic acid and activated by PRPP"
+    ],
+    "answer": "Aspartate transcarbamoylase — inhibited by CTP and activated by ATP",
+    "explanation": "Aspartate transcarbamoylase (ATCase) is the pacemaker enzyme of pyrimidine synthesis: it is inhibited by CTP (end-product feedback) and activated by ATP (purine-pyrimidine balance) (Ch.2 p. 27). (إنزيم Aspartate transcarbamoylase هو المنظم الرئيسي للبيريميدين: يتثبط بـ CTP ويتنشط بـ ATP)."
+  },
+  {
+    "id": "q-027",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 26–27)",
+    "prompt": "Which enzyme converts dUMP to TMP (using N⁵,N¹⁰-methylene H₄ folate) and is directly inhibited by the anticarcinogenic drug 5-fluorouracil?",
+    "options": [
+      "CTP synthase",
+      "Thymidylate synthase",
+      "Uridine kinase",
+      "Ribonucleotide reductase"
+    ],
+    "answer": "Thymidylate synthase",
+    "explanation": "Thymidylate synthase methylates dUMP to TMP using N⁵,N¹⁰-methylene tetrahydrofolate (producing H₂ folate) and is inhibited by the anticancer drug 5-fluorouracil (Ch.2 pp. 26–27). (إنزيم Thymidylate synthase يحول dUMP إلى TMP ويتثبط بـ 5-Fluorouracil)."
+  },
+  {
+    "id": "q-028",
+    "unit": "u3",
+    "type": "mcq",
+    "source": "Dr. Shaimaa Ch.2 (pp. 28–29)",
+    "prompt": "What are the water-soluble end products of pyrimidine catabolism in the liver, and which product increases markedly in urine during leukemia or severe X-ray radiation?",
+    "options": [
+      "Cytosine/Uracil → β-alanine; Thymine → β-aminoisobutyrate (elevated in leukemia and severe X-ray radiation)",
+      "Cytosine/Uracil → uric acid; Thymine → allantoin (elevated in gout)",
+      "Cytosine/Uracil → β-aminoisobutyrate; Thymine → β-alanine (elevated in diabetes)",
+      "Cytosine/Uracil → orotic acid; Thymine → xanthine (elevated in nephritis)"
+    ],
+    "answer": "Cytosine/Uracil → β-alanine; Thymine → β-aminoisobutyrate (elevated in leukemia and severe X-ray radiation)",
+    "explanation": "Pyrimidine catabolism yields β-alanine (from cytosine/uracil) and β-aminoisobutyrate (from thymine) plus CO₂ and NH₃. Because thymine is DNA-specific, β-aminoisobutyrate excretion rises sharply in leukemia and severe X-ray radiation due to massive DNA destruction (Ch.2 p. 28). (هدم السيتوزين واليوراسيل يدي β-alanine، وهدم الثايمين يدي β-aminoisobutyrate الذي يزيد في اللوكيميا والإشعاع لتكسير DNA)."
+  },
+  {
+    "id": "q-029",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 3–4)",
+    "prompt": "Which dimensions correctly describe physiological B-form DNA according to the Watson-Crick double helix model?",
+    "options": [
+      "Left-handed helix; 12 bp/turn; width 1.8 nm",
+      "Right-handed helix; 10.4 bp/turn; pitch 3.4 nm; width 2 nm; major groove 2.2 nm and minor groove 1.2 nm",
+      "Right-handed helix; 11 bp/turn; pitch 2.2 nm; width 3.4 nm",
+      "Parallel strands; 10.4 bp/turn; width 1.2 nm; no grooves"
+    ],
+    "answer": "Right-handed helix; 10.4 bp/turn; pitch 3.4 nm; width 2 nm; major groove 2.2 nm and minor groove 1.2 nm",
+    "explanation": "B-DNA consists of two antiparallel strands in a right-handed helix with 10.4 bp per turn, 3.4 nm per turn, 2 nm diameter, a 2.2 nm major groove, and a 1.2 nm minor groove (Dr. Omnia Pt.1 pp. 3–4). (شكل B-DNA يمين الالتفاف، 10.4 زوج قواعد لكل لفة، طول اللفة 3.4 نانو وعرضها 2 نانو، الشق الكبير 2.2 والصغير 1.2)."
+  },
+  {
+    "id": "q-030",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 4)",
+    "prompt": "Which THREE forces stabilize the B-DNA double helix?",
+    "options": [
+      "Peptide bonds, disulfide bridges, and ionic bonds",
+      "Hydrogen bonds between complementary bases, Van der Waals forces, and hydrophobic interactions of stacked base pairs",
+      "Phosphodiester bonds, glycosidic bonds, and metal chelation",
+      "Covalent cross-links, salt bridges, and ester bonds"
+    ],
+    "answer": "Hydrogen bonds between complementary bases, Van der Waals forces, and hydrophobic interactions of stacked base pairs",
+    "explanation": "As highlighted in the lecture margin ('three forces! cause stability', p. 4), B-DNA stability comes from hydrogen bonds between complementary bases plus Van der Waals forces and hydrophobic interactions of base stacking. (ثلاث قوى تثبت الـ DNA: روابط هيدروجينية + فان دير فالس + تفاعلات كارهة للماء)."
+  },
+  {
+    "id": "q-031",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 5)",
+    "prompt": "During thermal denaturation of DNA, which change occurs?",
+    "options": [
+      "Phosphodiester bonds break while hydrogen bonds remain intact",
+      "Hydrogen bonds disrupt, UV light absorption increases (hyperchromicity), and G≡C-rich DNA melts at a higher temperature than A=T-rich DNA",
+      "UV light absorption decreases (hypochromicity) and A=T-rich DNA melts at a higher temperature than G≡C-rich DNA",
+      "Denaturation is always irreversible upon slow cooling"
+    ],
+    "answer": "Hydrogen bonds disrupt, UV light absorption increases (hyperchromicity), and G≡C-rich DNA melts at a higher temperature than A=T-rich DNA",
+    "explanation": "Heating or pH change breaks H-bonds (leaving phosphodiester bonds intact) and causes hyperchromicity (increased UV absorption). Because G≡C has 3 H-bonds vs 2 for A=T, G≡C-rich DNA has a higher melting temperature (Tm = 50% helix loss) (Dr. Omnia Pt.1 p. 5). (التسخين يكسر الهيدروجينية فقط ويزود امتصاص UV، والـ G≡C يحتاج حرارة أعلى من A=T)."
+  },
+  {
+    "id": "q-032",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 7–8)",
+    "prompt": "How is a eukaryotic nucleosome structured, and where do histone and non-histone proteins contact DNA?",
+    "options": [
+      "Histone octamer (2 copies each of H2A, H2B, H3, H4) wrapped by ~140 bp (1.75 turns); H1 binds ~60 bp linker DNA; histones contact minor groove while non-histones contact major groove",
+      "Histone tetramer (H1, H2A, H3, H4) wrapped by 60 bp; H2B binds linker DNA; histones contact major groove",
+      "Acidic histones rich in glutamate wrapped by 200 bp; non-histones contact minor groove",
+      "Histone octamer containing 8 copies of H1 wrapped by 130 bp A–T rich DNA"
+    ],
+    "answer": "Histone octamer (2 copies each of H2A, H2B, H3, H4) wrapped by ~140 bp (1.75 turns); H1 binds ~60 bp linker DNA; histones contact minor groove while non-histones contact major groove",
+    "explanation": "Histones (basic: lysine & arginine) bind the minor groove; 2 copies each of H2A, H2B, H3, H4 form the octamer wrapped by 1.75 turns (~140 bp) of DNA; H1 binds the ~60 bp linker DNA; non-histone proteins contact the major groove (Dr. Omnia Pt.1 pp. 7–8). (النوكلوسوم = أوكتامر هستون ملفوف حوله 140 bp، و H1 على الـ linker DNA، والهستونات تلامس الـ minor groove)."
+  },
+  {
+    "id": "q-033",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 8 & 10)",
+    "prompt": "What are the three successive packing ratios and structures of eukaryotic DNA condensation?",
+    "options": [
+      "Packing ratio 10 → 10-nm fibril (nucleosomes); Packing ratio 50 → 30-nm solenoid (6 nucleosomes/turn, needs H1); Packing ratio 8000 → rosettes (6 loops/rosette, 30 rosettes/turn)",
+      "Packing ratio 5 → 5-nm fibril; Packing ratio 100 → 100-nm fiber; Packing ratio 1000 → telomeres",
+      "Packing ratio 50 → 10-nm fibril; Packing ratio 10 → 30-nm solenoid; Packing ratio 500 → kinetochore",
+      "Packing ratio 10 → solenoid; Packing ratio 50 → beads on a string; Packing ratio 8000 → histones"
+    ],
+    "answer": "Packing ratio 10 → 10-nm fibril (nucleosomes); Packing ratio 50 → 30-nm solenoid (6 nucleosomes/turn, needs H1); Packing ratio 8000 → rosettes (6 loops/rosette, 30 rosettes/turn)",
+    "explanation": "DNA packs in 3 levels: (1) ratio 10 → 10-nm nucleosome fibril; (2) ratio 50 (requires H1; H1 phosphorylation correlates with condensation) → 30-nm solenoid (6 nucleosomes/turn); (3) ratio 8000 → looped rosettes on protein scaffold (6 loops/rosette, 30 rosettes/turn) (Dr. Omnia Pt.1 p. 10). (نسب التكثيف بالترتيب: 10 للـ 10nm، ثم 50 للـ 30nm solenoid، ثم 8000 للـ rosettes)."
+  },
+  {
+    "id": "q-034",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 12–13)",
+    "prompt": "Which features specifically distinguish Z-form DNA from B-form and A-form DNA?",
+    "options": [
+      "Right-handed, thicker and shorter than B-DNA, forms under low humidity",
+      "Left-handed, alternating CGCGCG, zigzag backbone, longer and thinner than B-DNA, stabilized by cations/polyamines (spermine, spermidine) and G/C methylation",
+      "Triple-stranded helix formed by a third strand in the major groove, associated with myotonic dystrophy",
+      "Single-stranded clover-leaf structure containing 75–80 nucleotides"
+    ],
+    "answer": "Left-handed, alternating CGCGCG, zigzag backbone, longer and thinner than B-DNA, stabilized by cations/polyamines (spermine, spermidine) and G/C methylation",
+    "explanation": "Marked '✓ مهمة' (pp. 12–13): Z-DNA is a left-handed double helix of alternating CGCGCG with a zigzag backbone, longer and thinner than B-DNA, stabilized by cations/polyamines and methylation, often at 5' ends of genes (12–24 bp). A-DNA is thicker/shorter in low humidity; H-DNA is triple-stranded. (الـ Z-DNA يسار الالتفاف، أطول وأنحف، CGCGCG، ويثبت بالكاتيونات والبولي أمين والميثيليشن)."
+  },
+  {
+    "id": "q-035",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 12–13)",
+    "prompt": "How is triple-stranded DNA (H-DNA / Triplex) formed, and what clinical conditions are associated with its expansion?",
+    "options": [
+      "Hydrogen bonding of a third strand into the major groove of B-DNA; associated with myotonic dystrophy, muscular dystrophy, spinocerebellar ataxia, and colon cancer",
+      "Hydrogen bonding of a third strand into the minor groove of Z-DNA; associated with gout and xanthinuria",
+      "Covalent fusion of two A-DNA molecules; associated with sickle cell anemia",
+      "Supercoiling around histone H1; associated with orotic aciduria"
+    ],
+    "answer": "Hydrogen bonding of a third strand into the major groove of B-DNA; associated with myotonic dystrophy, muscular dystrophy, spinocerebellar ataxia, and colon cancer",
+    "explanation": "H-DNA (triplex) forms when a third strand hydrogen-bonds into the major groove of B-DNA; expansion of certain triplexes is linked to myotonic dystrophy, muscular dystrophy, spinocerebellar ataxia, and colon cancer (Dr. Omnia Pt.1 pp. 12–13). (الـ H-DNA ثلاثي الشريط في الـ major groove ومرتبط بضمور العضلات وسرطان القولون)."
+  },
+  {
+    "id": "q-036",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 14–15)",
+    "prompt": "Which combination of features accurately describes transfer RNA (tRNA)?",
+    "options": [
+      "80% of cellular RNA; largest RNA; 3'-terminus ends in UGA",
+      "15% of cellular RNA; smallest RNA (75–80 nt); clover-leaf shape; 3'-terminus ends in CCA-OH (amino acid attachment site); >85% have G at the 5'-terminus",
+      "5% of cellular RNA; linear codon carrier; 5'-terminus ends in CCA",
+      "15% of cellular RNA; forms 40S and 60S ribosomal subunits"
+    ],
+    "answer": "15% of cellular RNA; smallest RNA (75–80 nt); clover-leaf shape; 3'-terminus ends in CCA-OH (amino acid attachment site); >85% have G at the 5'-terminus",
+    "explanation": "Marked both '✓ مهمة' and 'mcq' in Dr. Omnia Pt.1 (pp. 14–15): tRNA is 15% of cellular RNA, smallest species (75–80 nt, MW 25,000–30,000 Da), clover-leaf with 3'-CCA-OH (ester linkage to activated amino acid) and 5'-G (>85%, remainder C). (الـ tRNA نسبته 15% وأصغر RNA، طرف 3' ينتهي بـ CCA-OH لحمل الحمض الأميني وطرف 5' غالباً G)."
+  },
+  {
+    "id": "q-037",
+    "unit": "u4",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 14–16)",
+    "prompt": "What percentage of total cellular RNA is rRNA, and what are the respective roles of the 40S and 60S subunits of the eukaryotic 80S ribosome?",
+    "options": [
+      "5% of cellular RNA; 40S contains peptide-bond enzymes, 60S contains 18S rRNA",
+      "80% of cellular RNA; 40S (small subunit, 18S rRNA) binds tRNA/mRNA, while 60S (large subunit) contains enzymes that link amino acids together",
+      "15% of cellular RNA; 40S carries amino acids, 60S unwinds DNA",
+      "80% of cellular RNA; both 40S and 60S are synthesized exclusively in mitochondria"
+    ],
+    "answer": "80% of cellular RNA; 40S (small subunit, 18S rRNA) binds tRNA/mRNA, while 60S (large subunit) contains enzymes that link amino acids together",
+    "explanation": "rRNA makes up 80% of cellular RNA (mRNA 5%, tRNA 15%). In the 80S ribosome, the 40S small subunit contains 18S rRNA and binds mRNA/tRNA, while the 60S large subunit contains the peptidyl transferase enzymes linking amino acids (Dr. Omnia Pt.1 pp. 14–16). (الـ rRNA يشكل 80%؛ الوحدة الصغرى 40S بها 18S rRNA وتمسك mRNA/tRNA، والكبرى 60S بها إنزيمات ربط الأحماض الأمينية)."
+  },
+  {
+    "id": "q-038",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 16)",
+    "prompt": "During DNA replication, what are the distinct roles of DNA helicase and DNA binding proteins (DBP / SSB)?",
+    "options": [
+      "Helicase joins Okazaki fragments; DBP synthesizes RNA primers",
+      "Helicase unwinds the double helix by breaking H-bonds; DBP binds separated single strands to prevent re-annealing",
+      "Helicase removes RNA primers; DBP relieves positive supertwists",
+      "Helicase synthesizes the leading strand; DBP synthesizes the lagging strand"
+    ],
+    "answer": "Helicase unwinds the double helix by breaking H-bonds; DBP binds separated single strands to prevent re-annealing",
+    "explanation": "DNA helicase untwists the double helix by breaking hydrogen bonds between strands, and single-stranded DNA binding proteins (DBP) keep the two separated strands from re-pairing (Dr. Omnia Pt.1 p. 16). (الـ Helicase يفك الحلزون بكسر الروابط الهيدروجينية، والـ DBP يمنع رجوع الشريطين لبعض)."
+  },
+  {
+    "id": "q-039",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 17–18)",
+    "prompt": "Which exact sequence of enzymes completes synthesis of the lagging strand (Okazaki fragments)?",
+    "options": [
+      "DNA ligase → Primase → DNA Pol I → DNA Pol III",
+      "Primase (RNA primer) → DNA polymerase III (Okazaki fragment) → DNA polymerase I (removes RNA primers & fills gaps) → DNA ligase (joins fragments)",
+      "DNA polymerase I (RNA primer) → DNA helicase → DNA polymerase III → RNA polymerase",
+      "DNA gyrase → DNA polymerase III → Primase → DNA polymerase I"
+    ],
+    "answer": "Primase (RNA primer) → DNA polymerase III (Okazaki fragment) → DNA polymerase I (removes RNA primers & fills gaps) → DNA ligase (joins fragments)",
+    "explanation": "On the lagging strand: (1) Primase synthesizes an RNA primer; (2) DNA Pol III extends from its 3'-end forming an Okazaki fragment; (3) DNA Pol I removes RNA primers and fills the gaps with DNA; (4) DNA ligase seals the fragments (Dr. Omnia Pt.1 pp. 17–18). (الترتيب على الشريط المتأخر: Primase ← DNA Pol III ← DNA Pol I يزيل البرايمر ويعوضه ← DNA Ligase يلحم القطع)."
+  },
+  {
+    "id": "q-040",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 18)",
+    "prompt": "How does DNA gyrase facilitate progression of the replication fork?",
+    "options": [
+      "By synthesizing RNA primers on the lagging strand",
+      "By removing positive supertwists ahead of the fork through nicking and resealing phosphodiester bonds in the DNA backbone",
+      "By removing mismatched bases after replication",
+      "By separating sister chromatids at the centromere"
+    ],
+    "answer": "By removing positive supertwists ahead of the fork through nicking and resealing phosphodiester bonds in the DNA backbone",
+    "explanation": "Rapid unwinding during replication creates positive supertwists ahead of the fork; DNA gyrase relieves these supertwists by nicking and sealing phosphodiester bonds in the DNA backbone (Dr. Omnia Pt.1 p. 18). (الـ DNA gyrase يفك الالتفاف الموجب الزائد عن طريق قص ولحم روابط الفوسفودايإستر)."
+  },
+  {
+    "id": "q-041",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 19)",
+    "prompt": "In bacterial RNA polymerase holoenzyme (~500,000 Da), what are the specific functions of the sigma (σ), α, β, and β' subunits?",
+    "options": [
+      "σ recognizes the promoter and facilitates unwinding; 2α are regulatory; β binds the DNA template; β' forms phosphodiester bonds",
+      "σ forms phosphodiester bonds; 2α unwind DNA; β terminates transcription; β' is regulatory",
+      "σ binds Rho protein; 2α form the RNA primer; β hydrolyzes ATP; β' binds ribosomes",
+      "σ remains permanently bound during elongation; 2α cleave introns; β synthesizes DNA"
+    ],
+    "answer": "σ recognizes the promoter and facilitates unwinding; 2α are regulatory; β binds the DNA template; β' forms phosphodiester bonds",
+    "explanation": "RNA polymerase consists of the sigma (σ) subunit (promoter recognition & local unwinding, dissociates after initiation) plus the core enzyme: 2 identical α subunits (regulatory), β subunit (binds DNA template), and β' subunit (catalyzes phosphodiester bonds) (Dr. Omnia Pt.1 p. 19). (وحدة سيجما للتعرف على الـ promoter، و2α تنظيمية، وβ تمسك قالب DNA، وβ' تكون روابط الفوسفودايإستر)."
+  },
+  {
+    "id": "q-042",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 20) & Pt.2 (p. 3)",
+    "prompt": "Which statement correctly describes initiation of mRNA transcription?",
+    "options": [
+      "Requires an RNA primer and grows in the 3' → 5' direction",
+      "Requires NO primer, starts with pppG or pppA (5'-triphosphate), and grows in the 5' → 3' direction",
+      "Starts with dATP or dGTP and retains the sigma subunit until termination",
+      "Uses dNTPs and requires monovalent Na⁺ ions instead of Mg²⁺/Mn²⁺"
+    ],
+    "answer": "Requires NO primer, starts with pppG or pppA (5'-triphosphate), and grows in the 5' → 3' direction",
+    "explanation": "Transcription requires no primer, initiates with pppG or pppA (leaving a 5'-triphosphate and free 3'-OH), elongates 5' → 3' using ATP/GTP/UTP/CTP + Mg²⁺ or Mn²⁺, and releases sigma after initiation (Dr. Omnia Pt.1 pp. 19–20; Pt.2 p. 3). (النسخ لا يحتاج برايمر، يبدأ بـ pppG أو pppA ويمشي من 5' لـ 3')."
+  },
+  {
+    "id": "q-043",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 20)",
+    "prompt": "During RNA elongation, approximately how many base pairs of DNA remain unwound inside the transcription bubble, and at what rate does it move?",
+    "options": [
+      "About 17 bp unwound; moving at ~50 nucleotides per second",
+      "About 140 bp unwound; moving at ~5 nucleotides per second",
+      "About 10.4 bp unwound; moving at ~500 nucleotides per second",
+      "About 60 bp unwound; moving at ~17 nucleotides per second"
+    ],
+    "answer": "About 17 bp unwound; moving at ~50 nucleotides per second",
+    "explanation": "During elongation, the transcription bubble contains ~17 bp of locally unwound DNA (with RNA polymerase and nascent RNA) and moves along DNA at ~50 nucleotides/second (Dr. Omnia Pt.1 p. 20). (فقاعة النسخ فيها حوالي 17 زوج قواعد مفتوح وتتحرك بسرعة 50 نيوكليوتيدة في الثانية)."
+  },
+  {
+    "id": "q-044",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 21)",
+    "prompt": "How do Rho (ρ)-independent and Rho (ρ)-dependent transcription termination differ?",
+    "options": [
+      "ρ-independent uses a hairpin followed by U residues (no extra factor); ρ-dependent uses Rho protein which has ATPase activity and dissociates RNA polymerase",
+      "ρ-independent requires ATPase activity; ρ-dependent relies solely on a hairpin followed by G residues",
+      "ρ-independent requires sigma factor; ρ-dependent requires DNA ligase",
+      "Both require DNA helicase and Okazaki primers"
+    ],
+    "answer": "ρ-independent uses a hairpin followed by U residues (no extra factor); ρ-dependent uses Rho protein which has ATPase activity and dissociates RNA polymerase",
+    "explanation": "In ρ-independent termination, RNA polymerase stops on its own at an RNA hairpin followed by U residues; in ρ-dependent termination, Rho protein (with ATPase activity) binds RNA polymerase and facilitates its dissociation (Dr. Omnia Pt.1 p. 21). (الإنهاء المستقل عن Rho بيكون Hairpin + U؛ والمعتمد على Rho بيحتاج بروتين Rho ذو نشاط ATPase)."
+  },
+  {
+    "id": "q-045",
+    "unit": "u5",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 4)",
+    "prompt": "Compare the mechanisms by which Rifamycin and Actinomycin inhibit transcription:",
+    "options": [
+      "Rifamycin binds dsDNA; Actinomycin binds the β subunit of RNA polymerase",
+      "Rifamycin binds the β subunit of RNA polymerase blocking the first phosphodiester bond (initiation); Actinomycin binds tightly to double-helical DNA blocking its template function",
+      "Both antibiotics bind the 40S ribosomal subunit",
+      "Rifamycin inhibits Rho ATPase; Actinomycin blocks aminoacyl-tRNA charging"
+    ],
+    "answer": "Rifamycin binds the β subunit of RNA polymerase blocking the first phosphodiester bond (initiation); Actinomycin binds tightly to double-helical DNA blocking its template function",
+    "explanation": "Rifamycin specifically inhibits transcription initiation (blocks formation of the 1st phosphodiester bond) by binding the β subunit of RNA polymerase, whereas Actinomycin binds tightly to double-helical DNA, preventing it from acting as a template (Dr. Omnia Pt.2 p. 4). (الريفاميسين يثبط وحدة β في RNA polymerase عند البداية، والأكتينوميسين يمسك في الـ DNA نفسه)."
+  },
+  {
+    "id": "q-046",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 1–2)",
+    "prompt": "Which statement about the genetic code is accurate?",
+    "options": [
+      "There are 64 codons: 61 coding codons, 3 nonsense/stop codons (UAA, UAG, UGA), and AUG is the main initiation codon for methionine",
+      "There are 64 codons: 60 coding codons, 4 stop codons, and UGG is the initiation codon",
+      "Each amino acid has exactly 3 codons, and the 1st base is the wobble position",
+      "The genetic code has zero exceptions in mitochondria"
+    ],
+    "answer": "There are 64 codons: 61 coding codons, 3 nonsense/stop codons (UAA, UAG, UGA), and AUG is the main initiation codon for methionine",
+    "explanation": "4³ = 64 codons: 61 encode 20 amino acids, 3 are stop/nonsense codons (UAA, UAG, UGA), and AUG initiates methionine. Only Met and Trp have 1 codon; Ser has 6; the 3rd base is the wobble base; mitochondrial RNA reads 4 codons differently (Dr. Omnia Pt.2 pp. 1–2). (64 كودون = 61 مشفرة + 3 توقف UAA/UAG/UGA، وكودون البداية AUG)."
+  },
+  {
+    "id": "q-047",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 2)",
+    "prompt": "What does the Wobble theory explain regarding codon–anticodon recognition?",
+    "options": [
+      "The first base of the codon is less specific than the second and third",
+      "The third nitrogenous base of the codon is less specific than the first and second in pairing with the tRNA anticodon",
+      "One codon can specify multiple different amino acids simultaneously",
+      "Ribosomes skip every third nucleotide during translocation"
+    ],
+    "answer": "The third nitrogenous base of the codon is less specific than the first and second in pairing with the tRNA anticodon",
+    "explanation": "Degeneracy of the genetic code (synonym codons) is explained by the Wobble theory: the 3rd base of the codon is less strict in base-pairing with its anticodon than the 1st and 2nd bases (Dr. Omnia Pt.2 p. 2). (نظرية الـ Wobble: القاعدة الثالثة في الكودون أقل تخصصاً في الارتباط مع الـ anticodon)."
+  },
+  {
+    "id": "q-048",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 2)",
+    "prompt": "During amino acid activation prior to translation, what are the two sequential reactions and to which base on tRNA is the amino acid attached?",
+    "options": [
+      "AA + GTP → AA-GDP + Pi; attached to 5'-Guanine of tRNA",
+      "AA + ATP ⇌ Aminoacyl-AMP + PPi, then Aminoacyl-AMP + tRNA ⇌ Aminoacyl-tRNA + AMP; attached to the terminal 3'-Adenine of tRNA",
+      "AA + UTP ⇌ Aminoacyl-UDP + Pi; attached to the anticodon loop",
+      "AA + ATP ⇌ Aminoacyl-ADP + Pi; attached to the D-loop"
+    ],
+    "answer": "AA + ATP ⇌ Aminoacyl-AMP + PPi, then Aminoacyl-AMP + tRNA ⇌ Aminoacyl-tRNA + AMP; attached to the terminal 3'-Adenine of tRNA",
+    "explanation": "Activation proceeds in 2 reversible steps consuming ATP → AMP + PPi (equivalent to 2 high-energy bonds) and attaches the amino acid to the terminal 3'-Adenine (CCA-OH) of tRNA (Dr. Omnia Pt.2 p. 2). (تنشيط الحمض الأميني بـ ATP يطلع Aminoacyl-AMP + PPi ثم يرتبط بالـ Adenine عند طرف 3' للـ tRNA)."
+  },
+  {
+    "id": "q-049",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 4–7)",
+    "prompt": "In translation initiation, which coenzyme donates the formyl group to methionyl-tRNA, and into which ribosomal site does fMet-tRNA bind in the assembled 80S initiation complex?",
+    "options": [
+      "SAM; binds into the A-site",
+      "N¹⁰-formyltetrahydrofolate; binds into the P-site",
+      "N⁵,N¹⁰-methylenetetrahydrofolate; binds into the E-site",
+      "PAPS; binds into the A-site"
+    ],
+    "answer": "N¹⁰-formyltetrahydrofolate; binds into the P-site",
+    "explanation": "Transformylase uses N¹⁰-formyltetrahydrofolate to form fMet-tRNA, which is positioned in the P-site paired with AUG (or less frequently GUG), leaving the A-site empty for the next aminoacyl-tRNA (Dr. Omnia Pt.2 pp. 4–7). (مانح مجموعة الفورميل هو N10-formyl-THF، والـ fMet-tRNA يدخل مباشرة في موقع P)."
+  },
+  {
+    "id": "q-050",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 5–6)",
+    "prompt": "Which pairing of translation initiation factors and their roles matches the lecture notes?",
+    "options": [
+      "IF-3 binds mRNA to the 40S subunit; IF-2 reacts with fMet-tRNA and GTP; IF-1 aids binding of the complex to AUG on 40S; IF-4 are cap-binding proteins",
+      "IF-1 hydrolyzes peptide bonds; IF-2 binds stop codons; IF-3 translocates the ribosome",
+      "IF-3 binds 60S directly to A-site; IF-2 uses UTP instead of GTP",
+      "IF-4 replaces peptidyl transferase during elongation"
+    ],
+    "answer": "IF-3 binds mRNA to the 40S subunit; IF-2 reacts with fMet-tRNA and GTP; IF-1 aids binding of the complex to AUG on 40S; IF-4 are cap-binding proteins",
+    "explanation": "IF-3 binds mRNA to 40S (and dissociates 80S with IF-1); IF-2 + GTP forms a complex with fMet-tRNA; IF-1 assists binding to AUG; IF-4 (cap-binding proteins + ATP) activates mRNA; all IFs release with GTP hydrolysis when 60S joins to form the 80S complex (Dr. Omnia Pt.2 pp. 5–6). (IF-3 لربط mRNA بالـ 40S، وIF-2 مع GTP للـ fMet-tRNA، وIF-1 لتثبيته على AUG، وIF-4 لـ cap الـ mRNA)."
+  },
+  {
+    "id": "q-051",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 7–8)",
+    "prompt": "During translation elongation, which factor + energy molecule catalyzes translocation (moving peptidyl-tRNA from A-site to P-site and advancing mRNA by 3 nucleotides)?",
+    "options": [
+      "EF-Tu (EF-1) + ATP",
+      "Peptidyl transferase + ATP",
+      "EF-G (EF-2 / translocase) + GTP",
+      "RF₁ + H₂O"
+    ],
+    "answer": "EF-G (EF-2 / translocase) + GTP",
+    "explanation": "EF-Tu (EF-1) + GTP inserts aminoacyl-tRNA into the A-site; peptidyl transferase forms the peptide bond; EF-G (EF-2 / translocase) + GTP drives translocation (uncharged tRNA leaves P-site, peptidyl-tRNA shifts A→P, mRNA shifts 3 nt) (Dr. Omnia Pt.2 pp. 7–8). (الـ EF-Tu/EF-1 يدخل الـ tRNA لموقع A، والـ EF-G/EF-2 مع GTP يعمل Translocation)."
+  },
+  {
+    "id": "q-052",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 8)",
+    "prompt": "During translation termination, which stop codons are recognized by Releasing Factor 1 (RF₁) versus Releasing Factor 2 (RF₂)?",
+    "options": [
+      "RF₁ recognizes UAA or UAG; RF₂ recognizes UAA or UGA",
+      "RF₁ recognizes UGA only; RF₂ recognizes AUG only",
+      "RF₁ recognizes UAG or UGA; RF₂ recognizes UAA only",
+      "RF₁ and RF₂ both recognize AUG and GUG"
+    ],
+    "answer": "RF₁ recognizes UAA or UAG; RF₂ recognizes UAA or UGA",
+    "explanation": "RF₁ recognizes UAA and UAG; RF₂ recognizes UAA and UGA. Binding of RF at the A-site activates peptidyl transferase to hydrolyze the ester bond between the completed polypeptide and tRNA in the P-site (Dr. Omnia Pt.2 p. 8). (RF1 تتعرف على UAA و UAG؛ و RF2 تتعرف على UAA و UGA)."
+  },
+  {
+    "id": "q-053",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 9)",
+    "prompt": "Which antibiotic inhibits peptidyl transferase activity specifically on the 60S ribosomal subunit in animals (eukaryotes), as opposed to bacterial 50S?",
+    "options": [
+      "Chloramphenicol",
+      "Cycloheximide",
+      "Erythromycin",
+      "Streptomycin"
+    ],
+    "answer": "Cycloheximide",
+    "explanation": "Cycloheximide inhibits peptidyl transferase of the 60S subunit in animals, whereas Chloramphenicol inhibits peptidyl transferase of bacterial 50S, Erythromycin binds bacterial 50S blocking translocation, Tetracycline binds 40S blocking aminoacyl-tRNA, and Streptomycin blocks fMet-tRNA initiation & causes misreading (Dr. Omnia Pt.2 p. 9). (الـ Cycloheximide يثبط 60S في الحيوان، والـ Chloramphenicol يثبط 50S في البكتيريا)."
+  },
+  {
+    "id": "q-054",
+    "unit": "u6",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 10)",
+    "prompt": "According to the Operon Theory, what constitutes an operon and when is it described as 'derepressed'?",
+    "options": [
+      "Regulator gene + repressor protein; derepressed when repressor binds operator",
+      "Structural genes + their adjacent operator gene; derepressed (active) when the repressor system is inactivated",
+      "Promoter + terminator only; derepressed when RNA polymerase dissociates",
+      "Introns + exons; derepressed during DNA replication"
+    ],
+    "answer": "Structural genes + their adjacent operator gene; derepressed (active) when the repressor system is inactivated",
+    "explanation": "An operon consists of structural genes together with their controlling operator gene. A regulator gene produces repressors that bind the operator to repress (shut off) the operon; when the repressor system is inactivated, the operon is active (derepressed) (Dr. Omnia Pt.2 p. 10). (الأوبيرون = الجينات البنائية + الجين المشغل Operator؛ ويكون Derepressed يعني نشط لما الـ repressor يتوقف)."
+  },
+  {
+    "id": "q-055",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (p. 12)",
+    "prompt": "Which group lists chemical mutagens explicitly cited in Chapter 5 as causes of gene mutations?",
+    "options": [
+      "Allopurinol, colchicine, and aspirin",
+      "Formaldehyde, nitrous acid, and acridines",
+      "Caffeine, theobromine, and theophylline",
+      "Spermine, spermidine, and thioredoxin"
+    ],
+    "answer": "Formaldehyde, nitrous acid, and acridines",
+    "explanation": "Chapter 5 (p. 12) lists 5 causes of mutations: replication errors, recombination events (e.g., immunoglobulin genes), chemical mutagens (formaldehyde, nitrous acid, acridines — underlined in lecture notes), irradiations (UV, X-rays, gamma rays), and spontaneous changes. (المطفرات الكيميائية المذكورة: الفورمالدهيد وحمض النيتروز والأكريدينات)."
+  },
+  {
+    "id": "q-056",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (pp. 12–13)",
+    "prompt": "Base substitution is the most common type of gene mutation. What distinguishes a transition from a transversion?",
+    "options": [
+      "Transition replaces a purine with a pyrimidine; transversion replaces a purine with a purine",
+      "Transition replaces a purine with another purine (or pyrimidine with pyrimidine); transversion replaces a purine with a pyrimidine (or vice versa)",
+      "Transition deletes 1 base; transversion inserts 3 bases",
+      "Transition is always silent; transversion is always nonsense"
+    ],
+    "answer": "Transition replaces a purine with another purine (or pyrimidine with pyrimidine); transversion replaces a purine with a pyrimidine (or vice versa)",
+    "explanation": "Transition = purine ↔ purine or pyrimidine ↔ pyrimidine; Transversion = purine ↔ pyrimidine (Dr. Omnia Pt.2 p. 13). (الـ Transition استبدال من نفس النوع بيورين ببيورين أو بيريميدين ببيريميدين؛ والـ Transversion استبدال نوع بنوع مختلف)."
+  },
+  {
+    "id": "q-057",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (p. 13)",
+    "prompt": "In sickle cell anemia (HbS), which exact missense mutation occurs in the β-globin gene?",
+    "options": [
+      "Coding strand GAG → GTG; mRNA codon GAG → GUG; position 6 amino acid changes from Glu to Val",
+      "Coding strand GTG → GAG; mRNA codon GUG → GAG; position 6 changes from Val to Glu",
+      "Coding strand GAG → TAG; mRNA codon GAG → UAG; premature stop at position 6",
+      "Coding strand GAA → GAG; mRNA codon GAA → GAG; silent change keeping Glu"
+    ],
+    "answer": "Coding strand GAG → GTG; mRNA codon GAG → GUG; position 6 amino acid changes from Glu to Val",
+    "explanation": "In HbS (classic exam table, Dr. Omnia Pt.2 p. 13), β-globin coding strand changes from GAG to GTG (a transversion A→T), changing mRNA codon GAG → GUG and replacing Glutamate (Glu) with Valine (Val) at position 6 of the β-chain. (أنيميا الخلايا المنجلية HbS: كودون mRNA يتغير من GAG إلى GUG فيتبدل Glu بـ Val في الموقع رقم 6)."
+  },
+  {
+    "id": "q-058",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (p. 13)",
+    "prompt": "Which base substitution converts an amino acid codon into a stop codon, causing premature termination and a usually nonfunctional protein (such as in thalassemia)?",
+    "options": [
+      "Silent mutation",
+      "Missense mutation",
+      "Nonsense mutation",
+      "In-frame insertion"
+    ],
+    "answer": "Nonsense mutation",
+    "explanation": "A nonsense mutation converts an amino acid codon into a termination (nonsense) codon (UAA, UAG, or UGA), terminating translation early and producing a nonfunctional protein as in thalassemia (Dr. Omnia Pt.2 p. 13). (طفرة الـ Nonsense تحول كودون حمض أميني إلى كودون توقف فتنهي الترجمة مبكراً كما في الثلاسيميا)."
+  },
+  {
+    "id": "q-059",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (p. 13)",
+    "prompt": "Why does a silent mutation produce NO change in the amino acid sequence of the encoded protein?",
+    "options": [
+      "Because it always occurs in a centromere",
+      "Because it forms a synonym codon that codes for the same amino acid (due to genetic code degeneracy)",
+      "Because DNA polymerase I immediately deletes the codon",
+      "Because it converts a stop codon into AUG"
+    ],
+    "answer": "Because it forms a synonym codon that codes for the same amino acid (due to genetic code degeneracy)",
+    "explanation": "A silent base substitution creates a synonym codon specifying the exact same amino acid, leaving the polypeptide sequence unchanged (Dr. Omnia Pt.2 p. 13). (الطفرة الصامتة تدي كودون مرادف لنفس الحمض الأميني فلا تغير البروتين)."
+  },
+  {
+    "id": "q-060",
+    "unit": "u7",
+    "type": "mcq",
+    "source": "Dr. Omnia Pt.2 Ch.5 (pp. 13–14)",
+    "prompt": "What is the molecular difference between deleting 1 base (`Deletion –1 (U)`) versus deleting 3 bases (`Deletion –3 (UGC)`) within an mRNA coding sequence?",
+    "options": [
+      "Deleting 1 base causes a frameshift altering all downstream codons (usually nonfunctional); deleting 3 bases preserves the reading frame and simply removes one amino acid (Cys)",
+      "Deleting 1 base removes only one amino acid; deleting 3 bases causes a frameshift",
+      "Both produce silent mutations with identical proteins",
+      "Deleting 3 bases always creates a transition mutation"
+    ],
+    "answer": "Deleting 1 base causes a frameshift altering all downstream codons (usually nonfunctional); deleting 3 bases preserves the reading frame and simply removes one amino acid (Cys)",
+    "explanation": "Deletion (or insertion) of 1 or 2 bases (not a multiple of 3) shifts the reading frame (frameshift mutation), scrambling every downstream amino acid (e.g., `Deletion –1 (U)`). Deletion of 3 or a multiple of 3 bases (`Deletion –3 (UGC)`) keeps the reading frame intact and only deletes 1 amino acid (Cys) (Dr. Omnia Pt.2 pp. 13–14). (حذف قاعدة أو اتنين يعمل Frameshift ويبوظ باقي السلسلة؛ أما حذف 3 قواعد يشيل حمض أميني واحد بدون إزاحة)."
+  },
+  {
+    "id": "q-061",
+    "unit": "u1",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.1 (p. 6)",
+    "prompt": "S-adenosyl methionine (SAM) acts as the physiological sulfur donor, whereas PAPS acts as the methyl donor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. The roles are reversed: SAM is the methyl group donor, while PAPS (3'-phosphoadenosine-5'-phosphosulfate) is the sulfur donor (Ch.1 p. 6). (خطأ: العكس، الـ SAM مانح ميثيل والـ PAPS مانح كبريت)."
+  },
+  {
+    "id": "q-062",
+    "unit": "u1",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.1 (pp. 6–8)",
+    "prompt": "Thymine (2,4-dioxy-5-methyl pyrimidine) occurs exclusively in DNA, Uracil occurs exclusively in RNA, and Cytosine occurs in both DNA and RNA.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Thymine is unique to DNA, Uracil is unique to RNA, while Adenine, Guanine, and Cytosine occur in both DNA and RNA (Ch.1 pp. 4 & 6). (صح: الثايمين في DNA فقط، واليوراسيل في RNA فقط، والسيتوزين في الاتنين)."
+  },
+  {
+    "id": "q-063",
+    "unit": "u1",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.1 (p. 8)",
+    "prompt": "Vitamin B1 (thiamine) contains a pyrimidine derivative, and thiouracil is used clinically to treat hyperthyroidism.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Vitamin B1 contains 2,5-dimethyl-6-amino pyrimidine, and thiouracil and related synthetic pyrimidines are used to treat hyperthyroidism (Ch.1 p. 8). (صح: فيتامين B1 فيه مشتق بيريميدين، والثيوراسيل يُستخدم لعلاج فرط الغدة الدرقية)."
+  },
+  {
+    "id": "q-064",
+    "unit": "u2",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 16 & 19)",
+    "prompt": "GTP is required as the energy source for AMP synthesis from IMP, whereas ATP is required as the energy source for GMP synthesis from IMP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. This reciprocal energy requirement balances cellular AMP and GMP pools from IMP (Ch.2 pp. 16 & 19). (صح: الـ GTP لازم لتصنيع AMP، والـ ATP لازم لتصنيع GMP للتوازن التبادلي)."
+  },
+  {
+    "id": "q-065",
+    "unit": "u2",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 14 & 19)",
+    "prompt": "De novo purine synthesis occurs in the mitochondria and directly synthesizes deoxyribonucleotides for DNA replication.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. All enzymes of de novo purine synthesis are located in the cytosol, and both de novo and salvage pathways synthesize ribonucleotides ONLY; deoxyribonucleotides are produced solely by reduction of ribonucleoside diphosphates (Ch.2 pp. 14 & 19). (خطأ: التصنيع في السيتوسول وبينتج ريبونيوكليوتيدات فقط)."
+  },
+  {
+    "id": "q-066",
+    "unit": "u2",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (p. 19)",
+    "prompt": "PRPP synthase is required for three pathways: de novo purine synthesis, purine salvage, and pyrimidine synthesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. As highlighted in the N.B. box on Ch.2 p. 19, PRPP synthase supplies PRPP for de novo purine synthesis, purine salvage (APRT/HGPRT), and pyrimidine synthesis (orotic acid + PRPP → OMP). (صح: الـ PRPP synthase مشترك في الثلاث مسارات دول)."
+  },
+  {
+    "id": "q-067",
+    "unit": "u3",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 22–23)",
+    "prompt": "Lesch-Nyhan syndrome is caused by a deficiency of Adenine phosphoribosyltransferase (APRT).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. Lesch-Nyhan syndrome is caused by a deficiency of Hypoxanthine-guanine phosphoribosyltransferase (HGPRTase), not APRT (Ch.2 pp. 22–23). (خطأ: متلازمة Lesch-Nyhan سببها نقص HGPRT مش APRT)."
+  },
+  {
+    "id": "q-068",
+    "unit": "u3",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 22–23)",
+    "prompt": "Aspirin (acetylsalicylic acid) can trigger secondary hyperuricemia by inhibiting renal uric acid excretion, whereas Allopurinol is used in gout therapy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Acetylsalicylic acid (aspirin) causes drug-induced secondary gout by inhibiting uric acid excretion, while Allopurinol (Xyloric) and Colchicine are used to treat gout (Ch.2 pp. 22–23). (صح: الأسبرين يقلل إفراز اليوريك فيسبب نقرس ثانوي دوائي، والألوبيورينول لعلاج النقرس)."
+  },
+  {
+    "id": "q-069",
+    "unit": "u3",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 25 & 27)",
+    "prompt": "Carbamoyl phosphate synthase II (CPS-II) is a mitochondrial enzyme that requires N-acetylglutamic acid for its activity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. That describes CPS-I (mitochondrial, urea cycle, requires N-acetylglutamic acid). CPS-II is cytosolic, acts in pyrimidine synthesis, uses glutamine, and does NOT require N-acetylglutamic acid (Ch.2 pp. 25 & 27). (خطأ: ده وصف CPS-I؛ أما CPS-II في السيتوسول ولا يحتاج NAG)."
+  },
+  {
+    "id": "q-070",
+    "unit": "u3",
+    "type": "tf",
+    "source": "Dr. Shaimaa Ch.2 (pp. 20–21 & 27)",
+    "prompt": "Uricase converts uric acid into highly water-soluble allantoin, and mammalian cells salvage pyrimidine nucleosides (not free bases directly) using ATP-dependent kinases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Uricase oxidizes uric acid to highly water-soluble allantoin + CO₂ (Ch.2 pp. 20–21), and mammalian cells convert pyrimidine nucleosides (uridine, cytidine, thymidine) to mononucleotides using ATP via uridine, cytidine, and thymidine kinases (Ch.2 p. 27). (صح: الـ Uricase يحول اليوريك لـ Allantoin عالي الذوبان، و salvage البيريميدين يعتمد على النيوكليوسيدات و ATP)."
+  },
+  {
+    "id": "q-071",
+    "unit": "u4",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 5)",
+    "prompt": "DNA with a high concentration of A=T base pairs denatures at a higher melting temperature (Tm) than DNA rich in G≡C base pairs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. A=T pairs have only 2 hydrogen bonds, so A=T-rich DNA denatures at a LOWER temperature than G≡C-rich DNA (3 hydrogen bonds) (Dr. Omnia Pt.1 p. 5). (خطأ: الـ A=T فيه رابطتين هيدروجين فقط فبينصهر عند حرارة أقل من G≡C)."
+  },
+  {
+    "id": "q-072",
+    "unit": "u4",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.1 Ch.3 (p. 12)",
+    "prompt": "Z-DNA is a left-handed double helix composed mainly of alternating cytosine and guanine bases (CGCGCG) and is longer and thinner than B-DNA.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Z-DNA is left-handed, zigzag-backboned, alternating CGCGCG, longer and thinner than B-DNA, and stabilized by cations/polyamines and G/C methylation (Dr. Omnia Pt.1 p. 12). (صح: Z-DNA يسار الالتفاف، CGCGCG، وأطول وأنحف من B-DNA)."
+  },
+  {
+    "id": "q-073",
+    "unit": "u4",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 6–8)",
+    "prompt": "Negative supercoiling is more common under normal physiological conditions, and human telomeres contain repeating (TTAGGG)n sequences.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Negative supercoils predominate physiologically (p. 6), and human chromatid ends (telomeres) carry variable (TTAGGG)n repeats while centromeres are A–T rich (~130 bp) (p. 8). (صح: الـ Negative supercoiling هو السائد فسيولوجياً، والتيلومير في الإنسان تتابعه TTAGGG)."
+  },
+  {
+    "id": "q-074",
+    "unit": "u5",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 17 & 20)",
+    "prompt": "Both DNA replication (by DNA polymerase III) and RNA transcription (by RNA polymerase) synthesize new nucleic acid chains in the 3' → 5' direction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. Both DNA and RNA chains are ALWAYS synthesized in the 5' → 3' direction (Dr. Omnia Pt.1 pp. 17 & 20; Pt.2 p. 3). (خطأ: كل من تضاعف DNA ونسخ RNA يمشي دائماً في اتجاه 5' إلى 3')."
+  },
+  {
+    "id": "q-075",
+    "unit": "u5",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 17 & 20)",
+    "prompt": "DNA polymerase III requires an RNA primer synthesized by primase to initiate DNA synthesis, whereas RNA polymerase requires NO primer to initiate transcription.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. DNA Pol III adds dNTPs to the 3'-end of an RNA primer made by primase (p. 17), while RNA polymerase starts directly with pppG or pppA without any primer (p. 20). (صح: تضاعف DNA يحتاج RNA primer، بينما النسخ لا يحتاج برايمر)."
+  },
+  {
+    "id": "q-076",
+    "unit": "u6",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 1–2)",
+    "prompt": "Because the genetic code is degenerate, a single codon can code for two or more different amino acids at the same time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. The genetic code is UNAMBIGUOUS (each codon specifies ONLY ONE amino acid); degeneracy means multiple synonym codons can encode the same amino acid (Dr. Omnia Pt.2 p. 2). (خطأ: الكودون الواحد يدي حمض أميني واحد فقط [Unambiguous]، أما الترادف [Degeneracy] فمعناه كذا كودون لنفس الحمض الأميني)."
+  },
+  {
+    "id": "q-077",
+    "unit": "u6",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 9)",
+    "prompt": "Chloramphenicol inhibits peptidyl transferase on bacterial 50S subunits, whereas Erythromycin binds bacterial 50S subunits to inhibit translocation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Both target bacterial 50S subunits but block different steps: Chloramphenicol inhibits peptidyl transferase, while Erythromycin inhibits translocation (Dr. Omnia Pt.2 p. 9). (صح: الكلورامفينيكول يثبط الـ peptidyl transferase، والإريثروميسين يثبط الـ translocation على 50S البكتيرية)."
+  },
+  {
+    "id": "q-078",
+    "unit": "u6",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.2 Ch.4 (p. 10)",
+    "prompt": "In the Operon Theory, binding of repressor proteins to the operator gene activates the structural genes, making the operon derepressed.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. Binding of repressors to the operator INHIBITS it and shuts off structural genes (the operon is REPRESSED); the operon is derepressed (active) only when the repressor system is inactivated (Dr. Omnia Pt.2 p. 10). (خطأ: ارتباط الـ Repressor بالـ Operator يوقف الأوبيرون [Repressed] مش ينشطه)."
+  },
+  {
+    "id": "q-079",
+    "unit": "u7",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.2 Ch.5 (p. 13)",
+    "prompt": "Replacing a purine with a pyrimidine is called a transversion, and sickle cell anemia (HbS) is a classic example of a missense mutation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "True. Purine ↔ pyrimidine substitution is a transversion, and HbS (GAG→GUG, Glu→Val at β-chain position 6) is a missense mutation caused by an A→T transversion on the coding strand (Dr. Omnia Pt.2 p. 13). (صح: استبدال بيورين ببيريميدين هو Transversion، و HbS مثال كلاسيكي لطفرة Missense)."
+  },
+  {
+    "id": "q-080",
+    "unit": "u7",
+    "type": "tf",
+    "source": "Dr. Omnia Pt.2 Ch.5 (pp. 13–14)",
+    "prompt": "Deletion of three nucleotides in a gene always causes a frameshift mutation that scrambles all downstream amino acids.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "False. Deletion of 3 (or a multiple of 3) bases produces NO change in reading frame and only removes one or more amino acids; frameshift occurs when 1 or 2 bases (not a multiple of 3) are deleted or inserted (Dr. Omnia Pt.2 pp. 13–14). (خطأ: حذف 3 قواعد لا يغير إطار القراءة وإنما يحذف حمض أميني واحد فقط)."
+  },
+  {
+    "id": "q-081",
+    "unit": "u2",
+    "type": "essay",
+    "examPriority": true,
+    "source": "Doctor Exam Announcement · Dr. Shaimaa Ch.2 (pp. 17 & 26–27)",
+    "prompt": "Illustrate (with equations/pathways ONLY): The Salvage Pathway of Purines and Pyrimidines.",
+    "answer": "A) Purine Salvage Pathway (1-step, PRPP-dependent — critical in brain cells, RBCs & WBCs):\n1. Adenine + PRPP —[Adenine Phosphoribosyltransferase (APRT)]→ AMP + PPi\n2. Hypoxanthine + PRPP —[Hypoxanthine-Guanine Phosphoribosyltransferase (HGPRT)]→ IMP + PPi\n3. Guanine + PRPP —[Hypoxanthine-Guanine Phosphoribosyltransferase (HGPRT)]→ GMP + PPi\n   (Note: IMP can then be converted to AMP or GMP.)\n\nB) Pyrimidine Salvage Pathway (2-step / ATP-dependent nucleoside kinases — mammalian cells salvage nucleosides, not free bases directly):\nStep 1 (Phosphorylase — Base → Nucleoside):\n• Pyrimidine base (Uracil / Thymine) + Ribose-1-P —[Pyrimidine Phosphorylase]→ Pyrimidine nucleoside (Uridine / Thymidine) + Pi\n\nStep 2 (Nucleoside Kinases — Nucleoside + ATP → Mononucleotide + ADP):\n• Uridine (Uracil + Ribose) + ATP —[Uridine Kinase]→ UMP + ADP\n• Cytidine (Cytosine + Ribose) + ATP —[Cytidine Kinase]→ CMP + ADP\n• Thymidine (Thymine + Ribose) + ATP —[Thymidine Kinase]→ TMP + ADP",
+    "rubric": [
+      "Stated tissues relying on purine salvage (brain cells, RBCs, WBCs)",
+      "Wrote Adenine + PRPP → AMP + PPi via APRT",
+      "Wrote Hypoxanthine + PRPP → IMP + PPi and Guanine + PRPP → GMP + PPi via HGPRT",
+      "Wrote Pyrimidine phosphorylase reaction (base + Ribose-1-P → nucleoside + Pi)",
+      "Wrote all 3 ATP-dependent pyrimidine kinase reactions (Uridine→UMP, Cytidine→CMP, Thymidine→TMP + ADP)"
+    ],
+    "explanation": "Doctor's #1 explicit Illustrate question! Purine salvage uses PRPP in ONE step (APRT/HGPRT releasing PPi), whereas pyrimidine salvage phosphorylates nucleosides with ATP via Uridine, Cytidine, and Thymidine Kinases (releasing ADP). (أهم سؤال Illustrate: البيورين خطوة واحدة بـ PRPP و APRT/HGPRT، والبيريميدين بـ ATP و Uridine/Cytidine/Thymidine Kinase)."
+  },
+  {
+    "id": "q-082",
+    "unit": "u2",
+    "type": "essay",
+    "examPriority": true,
+    "source": "Doctor Exam Announcement · Dr. Shaimaa Ch.2 (p. 19)",
+    "prompt": "Illustrate (with coupled redox diagram & key facts ONLY): Conversion of Ribonucleotides to Deoxyribonucleotides.",
+    "answer": "Key Requirements:\n• Substrates MUST be in the Diphosphate form (Ribonucleoside diphosphates: ADP, GDP, CDP, UDP).\n• Thioredoxin: small protein with 2 cysteine residues (2 –SH groups forming a disulfide –S–S– bond when oxidized) acting as hydrogen carrier.\n• Occurs mainly during DNA replication.\n\nCoupled Redox Cycle:\n1. Reduction Step:\n   Ribonucleoside diphosphate (NDP) + Reduced Thioredoxin (–SH, –SH)\n      —[Ribonucleotide Reductase]→\n   2'-Deoxyribonucleoside diphosphate (dNDP) + Oxidized Thioredoxin (–S–S–) + H₂O\n\n2. Regeneration Step:\n   Oxidized Thioredoxin (–S–S–) + NADPH + H⁺\n      —[Thioredoxin Reductase]→\n   Reduced Thioredoxin (–SH, –SH) + NADP⁺",
+    "rubric": [
+      "Specified that substrates MUST be Ribonucleoside diphosphates (NDPs → 2'-dNDPs)",
+      "Defined Thioredoxin (small protein with 2 cysteine –SH groups acting as hydrogen carrier)",
+      "Wrote Reduction step: NDP + Reduced thioredoxin → 2'-dNDP + Oxidized thioredoxin via Ribonucleotide reductase",
+      "Wrote Regeneration step: Oxidized thioredoxin + NADPH + H⁺ → Reduced thioredoxin + NADP⁺ via Thioredoxin reductase"
+    ],
+    "explanation": "Doctor's #2 explicit Illustrate question! Draw the two coupled curved arrows (top: NDP → 2'-dNDP via Ribonucleotide reductase; bottom: NADPH+H⁺ → NADP⁺ via Thioredoxin reductase) linked through Reduced ↔ Oxidized Thioredoxin. (تاني سؤال Illustrate مهم: الدائرة المزدوجة لـ Ribonucleotide reductase و Thioredoxin reductase على مستوى الـ Diphosphate)."
+  },
+  {
+    "id": "q-083",
+    "unit": "u3",
+    "type": "essay",
+    "examPriority": true,
+    "source": "Doctor Exam Announcement · Dr. Shaimaa Ch.2 (pp. 22–24)",
+    "prompt": "Illustrate (with structured pathway/causes, symptoms & treatment): Gout (Hyperuricemia) including Lesch-Nyhan Syndrome.",
+    "answer": "Definition: Metabolic disorder characterized by increased serum uric acid (Hyperuricemia).\n\n1. Causes:\nA) Primary Gout:\n   • ↑ PRPP Synthase activity → ↑ Purine synthesis & excretion (Metabolic gout)\n   • ↓ HGPRTase activity (Lesch-Nyhan Syndrome) → Block salvage → ↑ PRPP → ↑ De novo purine synthesis → ↑ Uric acid\n   • ↓ Glucose-6-phosphatase (Von Gierke's disease) → ↑ G6P → Activates HMP shunt → ↑ Ribose-5-P → ↑ PRPP → ↑ Purine synthesis & catabolism\n\nB) Secondary Gout:\n   • ↑ Cell division (e.g., Leukemia) → ↑ Purine turnover (Metabolic gout)\n   • ↓ Renal uric acid excretion (Nephritis, Lead poisoning) → Renal damage (Renal gout)\n   • Drugs: Acetylsalicylic acid (Aspirin) → inhibits uric acid excretion (Drug-induced)\n\n2. Symptoms / Effects (Pin-shaped Monosodium Urate crystals / Tophi):\n   • Joints: Phagocytosed by WBCs → Acute Gouty Arthritis (first affects small joints, especially big toe metatarsophalangeal joint → severe pain)\n   • Kidney: Uric acid tophi → Uric acid renal stones\n   • Cartilage (e.g., Ear): Cartilage destruction\n   • Lesch-Nyhan triad: (1) Hyperuricemia & gout, (2) Neurological disorders, (3) Uric acid renal stones\n\n3. Treatment:\n   • Treat the underlying cause\n   • Allopurinol (Xyloric) — inhibits xanthine oxidase\n   • Colchicine — treats acute gout by inhibiting WBC phagocytosis of urate crystals (blocks chemotactic release)",
+    "rubric": [
+      "Listed all 3 Primary Gout causes (↑ PRPP synthase, ↓ HGPRTase/Lesch-Nyhan, ↓ G6Pase/Von Gierke's with HMP shunt pathway)",
+      "Listed all 3 Secondary Gout causes (Leukemia, Nephritis/Lead poisoning, Aspirin)",
+      "Listed all 3 Tophi symptom sites (Big toe MTP joint → Acute Gouty Arthritis, Kidney → stones, Ear cartilage → destruction)",
+      "Listed Lesch-Nyhan triad (Hyperuricemia/gout, Neurological disorders, Renal stones)",
+      "Listed treatments (Treat cause, Allopurinol/Xyloric, Colchicine with WBC phagocytosis inhibition mechanism)"
+    ],
+    "explanation": "Doctor's #3a explicit Illustrate question! Remember to write arrow chains for Von Gierke's (↓G6Pase → ↑G6P → HMP shunt → ↑R5P → ↑PRPP) and Lesch-Nyhan (↓HGPRT → ↑PRPP → ↑Uric acid). (سؤال النقرس: قسّمه لأسباب أولية وثانوية بأسهم، ثم أعراض التوفي في المفصل والكلية والغضروف، ثم العلاج)."
+  },
+  {
+    "id": "q-084",
+    "unit": "u3",
+    "type": "essay",
+    "examPriority": true,
+    "source": "Doctor Exam Announcement · Dr. Shaimaa Ch.2 (pp. 26 & 28–29)",
+    "prompt": "Illustrate (with pathway block, causes & symptoms): Orotic Aciduria.",
+    "answer": "Definition: Genetic metabolic disorder of pyrimidine biosynthesis characterized by accumulation of orotic acid in blood and massive urinary excretion.\n\nPathway Block:\nDihydroorotic acid (DHOA) —[1. Dihydroorotate Dehydrogenase ❌]→ Orotic Acid (OA)\nOrotic Acid + PRPP —[2. Orotate Phosphoribosyltransferase ❌]→ OMP + PPi\nOMP —[3. Orotate Monophosphate Decarboxylase ❌]→ UMP + CO₂\n   ↓ (Block causes buildup of Orotic acid & Dihydroorotic acid)\n\nCauses (Deficiency of any of 3 enzymes):\n1. Dihydroorotate dehydrogenase\n2. Orotate phosphoribosyltransferase\n3. Orotate monophosphate (OMP) decarboxylase\n\nSymptoms (4 classic signs):\n1. Growth retardation\n2. Mental retardation\n3. Anemia\n4. Excretion of large amounts of orotic acid and dihydroorotic acid in urine",
+    "rubric": [
+      "Defined Orotic Aciduria as a genetic disorder of pyrimidine metabolism",
+      "Illustrated the blocked steps (DHOA → OA → OMP → UMP)",
+      "Named all 3 deficient enzymes (Dihydroorotate dehydrogenase, Orotate phosphoribosyltransferase, OMP decarboxylase)",
+      "Listed all 4 symptoms (Growth retardation, Mental retardation, Anemia, massive urinary orotic & dihydroorotic acid excretion)"
+    ],
+    "explanation": "Doctor's #3b explicit Illustrate question! Memorize the 3 consecutive enzymes on DHOA → OA → OMP → UMP and the 4 symptoms (Growth retardation, Mental retardation, Anemia, Urinary orotic/dihydroorotic acid). (سؤال Orotic aciduria: نقص 3 إنزيمات متتالية + 4 أعراض: تأخر نمو، تأخر عقلي، أنيميا، وإفراز كميات كبيرة في البول)."
+  },
+  {
+    "id": "q-085",
+    "unit": "u2",
+    "type": "essay",
+    "examPriority": true,
+    "source": "Doctor Exam Announcement · Dr. Shaimaa Ch.2 (pp. 18 & 27)",
+    "prompt": "Illustrate (with pathway targets & mechanisms ONLY): Inhibitors of Purine and Pyrimidine Synthesis.",
+    "answer": "High-Toxicity Targets of Synthesis Inhibitors: (1) Rapidly growing microorganisms, (2) Developing fetus, (3) Tumor cells.\n\nA) Inhibitors of Purine Synthesis:\n1. Glutamine Analogs — e.g., Azaserine:\n   • Mechanism: Inhibits PRPP Glutamyl Amidotransferase (blocks Step 2: PRPP + Gln → 5-Phosphoribosylamine)\n2. Folic Acid Analogs — e.g., Methotrexate & Trimethoprim:\n   • Mechanism: Competitive inhibition of reduction of Dihydrofolic acid (DHFA) → Tetrahydrofolic acid (THFA) → limits THFA available to donate C2 & C8 in purine ring synthesis\n3. Synthetic Purine Analog (Ch.1 p. 6): 6-Mercaptopurine (anticancer chemotherapy)\n\nB) Inhibitors of Pyrimidine Synthesis:\n1. 5-Fluorouracil (5-FU) (Anticarcinogenic drug):\n   • Mechanism: Inhibits Thymidylate Synthase (blocks dUMP + N⁵,N¹⁰-Methylene-THF → TMP + H₂ folate)\n2. Physiological Feedback Inhibitors:\n   • CTP inhibits Aspartate Transcarbamoylase (ATCase — pacemaker enzyme)\n   • (Compare Purines: AMP/ADP/GMP/GDP inhibit PRPP Synthase; AMP/GMP inhibit PRPP Glutamyl Amidotransferase)",
+    "rubric": [
+      "Listed the 3 vulnerable targets (rapidly growing microorganisms, developing fetus, tumor cells)",
+      "Wrote Azaserine (glutamine analog) → inhibits PRPP Glutamyl Amidotransferase",
+      "Wrote Methotrexate & Trimethoprim (folic acid analogs) → competitively inhibit DHFA → THFA reduction",
+      "Wrote 5-Fluorouracil (5-FU) → inhibits Thymidylate Synthase (blocks dUMP → TMP)",
+      "Mentioned physiological feedback inhibition (CTP on ATCase; AMP/GMP on purine enzymes)"
+    ],
+    "explanation": "Doctor's #4 explicit Illustrate question! Combine Purine inhibitors (Azaserine on Amidotransferase; Methotrexate/Trimethoprim blocking DHFA→THFA; 6-MP) with Pyrimidine inhibitor (5-Fluorouracil on Thymidylate Synthase) and physiological feedback regulators. (مثبطات البيورين: Azaserine و Methotrexate/Trimethoprim؛ ومثبط البيريميدين: 5-Fluorouracil على Thymidylate synthase)."
+  },
+  {
+    "id": "q-086",
+    "unit": "u1",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.1 (p. 2) & Ch.2 (pp. 11–13)",
+    "prompt": "Illustrate (with flowchart & enzymes): Stepwise Hydrolysis and Gastrointestinal Digestion of Nucleoproteins.",
+    "answer": "Stepwise Enzymatic Digestion Flowchart:\n• Mouth: No digestion\n• Stomach:\n  Nucleoprotein —[Pepsin]→ Nuclein + Protein fraction\n• Small Intestine (Pancreatic Juice — Pancreatic acini, pH 8, active):\n  Nuclein —[Trypsin]→ Nucleic acid (DNA / RNA) + Remaining protein (→ Amino acids)\n  DNA —[Deoxyribonuclease]→ Oligonucleotides\n  RNA —[Ribonuclease]→ Oligonucleotides (+ certain pyrimidine nucleotides)\n• Small Intestine (Succus Entericus — Glands of Brunner & Lieberkühn, pH 8.6, active):\n  Oligonucleotides —[Phosphodiesterase]→ Mononucleotides\n  Mononucleotides —[Phosphatase / Nucleotidase]→ Mononucleosides + Phosphoric acid (H₃PO₄)\n  Mononucleosides (absorbed & cleaved in mucosa) —[Nucleosidase]→ Nitrogenous base (Purines: A, G; Pyrimidines: U, T, C) + Pentose sugar (Ribose / Deoxyribose)\n\nAbsorption (via Portal Vein → Liver): Amino acids, Nitrogenous bases, Phosphoric acid, Pentoses (N.B.: Pentoses are NOT reused for new nucleic acids; excreted in urine).",
+    "rubric": [
+      "Noted no digestion in mouth and Pepsin in stomach (Nucleoprotein → Nuclein + Protein)",
+      "Showed Trypsin (Nuclein → Nucleic acid) and pancreatic RNase/DNase (pH 8 → Oligonucleotides)",
+      "Showed Succus entericus enzymes at pH 8.6 (Phosphodiesterase → Mononucleotides; Phosphatase/Nucleotidase → Nucleosides + Pi; Nucleosidase → Base + Pentose)",
+      "Listed final hydrolysis products (Purines A/G, Pyrimidines U/T/C, Ribose/Deoxyribose, H₃PO₄) and portal absorption/pentose excretion note"
+    ],
+    "explanation": "Integrates the Ch.1 p. 2 hydrolysis hierarchy with the Ch.2 pp. 11–13 digestive enzyme cascade (Pepsin → Trypsin → RNase/DNase → Phosphodiesterase → Phosphatase → Nucleosidase). (مخطط الهضم الكامل: بيبسين ← تريبسين ← نيوكلييز ← فوسفودايإستيريز ← فوسفاتيز ← نيوكليوسيديز)."
+  },
+  {
+    "id": "q-087",
+    "unit": "u2",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.2 (pp. 14–15)",
+    "prompt": "Illustrate (with atom-origin map & equations ONLY): Metabolic Origins of the Purine Ring Atoms and the First Two Steps of De Novo Purine Synthesis.",
+    "answer": "A) Metabolic Origins of Purine Ring Atoms (1–9) (Cytosol, mainly liver):\n• N1 ← Amino group of Aspartic acid\n• N3 & N9 ← Amide nitrogen of Glutamine\n• C6 ← Respiratory CO₂ (Krebs cycle, fixed with Biotin)\n• C4, C5 & N7 ← Glycine\n• C8 ← N⁵,N¹⁰-Methenyl-tetrahydrofolate (Folinic acid)\n• C2 ← N¹⁰-Formyl-tetrahydrofolate (Folinic acid; formate from β-carbon of serine or FIGLU)\n\nB) First Two Equations of De Novo Purine Synthesis (High-Yield Exam Focus):\nStep ①:\n  α-D-Ribose 5-phosphate + ATP —[PRPP Synthase, Mg²⁺]→ 5-Phosphoribosyl-1-pyrophosphate (PRPP) + AMP\n\nStep ② (Committed step):\n  PRPP + Glutamine + H₂O —[PRPP Glutamyl Amidotransferase]→ 5-Phospho-β-D-ribosylamine + Glutamate + PPi\n\n(Pathway continues through 11 total steps utilizing 6 ATP → Inosine Monophosphate [IMP].)",
+    "rubric": [
+      "Correctly mapped all 9 purine ring atoms (N1=Asp, N3/N9=Gln, C6=CO₂, C4/C5/N7=Gly, C2/C8=THF/folinic acid)",
+      "Wrote Step 1 accurately: α-D-Ribose-5-P + ATP → PRPP + AMP via PRPP Synthase (Mg²⁺)",
+      "Wrote Step 2 accurately: PRPP + Glutamine + H₂O → 5-Phospho-β-D-ribosylamine + Glutamate + PPi via PRPP Glutamyl Amidotransferase",
+      "Noted cytosolic location and final de novo product IMP (utilizing 6 ATP)"
+    ],
+    "explanation": "Directly targets the doctor's handwritten notes ('sources' on p. 14 and 'أول معادلتين' on p. 15). Watch the classic trap: Step 1 releases AMP (not ADP) because a pyrophosphate group is transferred! (مصادر ذرات حلقة البيورين + أول معادلتين في التصنيع؛ انتبه إن المعادلة الأولى بتطلع AMP)."
+  },
+  {
+    "id": "q-088",
+    "unit": "u2",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.2 (pp. 16 & 18–19)",
+    "prompt": "Illustrate (with equations & regulatory arrows): Conversion of IMP to AMP & GMP and Its Reciprocal Regulation.",
+    "answer": "A) Branch 1 — IMP → AMP:\n1. IMP + Aspartate + GTP (Mg²⁺) —[Adenylosuccinate Synthase]→ Adenylosuccinate (AMPS) + H₂O (+ GDP + Pi)\n2. Adenylosuccinate (AMPS) —[Adenylosuccinase]→ AMP + Fumarate\n\nB) Branch 2 — IMP → GMP:\n1. IMP + H₂O + NAD⁺ —[IMP Dehydrogenase]→ Xanthosine Monophosphate (XMP) + NADH + H⁺\n2. XMP + Glutamine + ATP —[Transamidinase / GMP Synthetase]→ GMP + Glutamate (+ AMP + PPi)\n\nC) Reciprocal Regulation & Feedback Control:\n• AMP ──(−)──▶ inhibits IMP → AMPS\n• GMP ──(−)──▶ inhibits IMP → XMP\n• GTP ──(+)──▶ activates & supplies energy for IMP → AMPS (AMP synthesis)\n• ATP ──(+)──▶ activates & supplies energy for IMP → XMP (GMP synthesis)\n• Upstream feedback: AMP, ADP, GMP, GDP ──(−)──▶ PRPP Synthase; AMP & GMP ──(−)──▶ PRPP Glutamyl Amidotransferase",
+    "rubric": [
+      "Wrote IMP → AMPS → AMP with Aspartate, GTP, Adenylosuccinate synthase, and Adenylosuccinase (−Fumarate)",
+      "Wrote IMP → XMP → GMP with NAD⁺ (IMP dehydrogenase) and Glutamine + ATP (Transamidinase)",
+      "Showed negative feedback: AMP inhibits its own branch (IMP→AMPS) and GMP inhibits its own branch (IMP→XMP)",
+      "Showed reciprocal cross-activation: GTP (+) drives AMP branch and ATP (+) drives GMP branch"
+    ],
+    "explanation": "Classic diagram from Ch.2 p. 16: AMP needs GTP + Aspartate, GMP needs ATP + Glutamine, each end-product inhibits its own branch, and each triphosphate activates the opposite branch. (التنظيم التبادلي: كل منتج يثبط فرعه، و GTP ينشط فرع AMP، و ATP ينشط فرع GMP)."
+  },
+  {
+    "id": "q-089",
+    "unit": "u3",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.2 (pp. 20–21)",
+    "prompt": "Illustrate (with reaction pathway ONLY): Catabolism of Purines (Adenosine and Guanosine) to Uric Acid and Allantoin.",
+    "answer": "Purine Catabolism Pathway (Mainly in Liver):\n\nLeft Branch (Adenosine → Hypoxanthine):\n1. Adenosine —[Adenosine Deaminase]→ Inosine + NH₃\n2. Inosine + Pi —[Purine Nucleoside Phosphorylase]→ Hypoxanthine + Ribose-1-Phosphate\n\nRight Branch (Guanosine → Xanthine):\n1. Guanosine + Pi —[Purine Nucleoside Phosphorylase]→ Guanine + Ribose-1-Phosphate\n2. Guanine —[Guanase]→ Xanthine + NH₃\n\nConvergence & Final Oxidation:\n3. Hypoxanthine + O₂ + H₂O —[Xanthine Oxidase]→ Xanthine + H₂O₂\n4. Xanthine + O₂ + H₂O —[Xanthine Oxidase]→ Uric Acid + H₂O₂  (End product in man & mammals per lecture notes)\n5. Uric Acid + [O] + H₂O —[Uricase]→ Allantoin (highly water-soluble) + CO₂  (In species possessing Uricase)",
+    "rubric": [
+      "Wrote Adenosine → Inosine (+ NH₃) via Adenosine Deaminase, then Inosine + Pi → Hypoxanthine + Ribose-1-P via PNP",
+      "Wrote Guanosine + Pi → Guanine + Ribose-1-P via PNP, then Guanine → Xanthine (+ NH₃) via Guanase",
+      "Wrote BOTH Xanthine Oxidase steps (Hypoxanthine → Xanthine → Uric Acid, using O₂ + H₂O and producing H₂O₂)",
+      "Wrote Uricase step (Uric Acid + [O] + H₂O → Allantoin + CO₂) noting Allantoin is highly water-soluble"
+    ],
+    "explanation": "Notice the symmetry: Adenosine is deaminated FIRST then loses Ribose-1-P, whereas Guanosine loses Ribose-1-P FIRST then is deaminated by Guanase; both converge at Xanthine → Uric Acid via Xanthine Oxidase! (الأدينوسين يتشال منه الأمونيا الأول ثم السكر؛ الجوانوسين يتشال السكر الأول ثم الأمونيا بـ Guanase، والاتنين يتقابلوا عند الزانثين)."
+  },
+  {
+    "id": "q-090",
+    "unit": "u3",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.2 (pp. 25–28)",
+    "prompt": "Illustrate (with pathways & CPS-I vs CPS-II comparison): De Novo Pyrimidine Synthesis (to UMP, CTP, TMP) and Pyrimidine Catabolism.",
+    "answer": "A) Ring Origins: N3 ← Glutamine | C2 ← Respiratory CO₂ | N1, C4, C5, C6 ← Aspartic acid.\n\nB) CPS-I vs CPS-II:\n• CPS-I: Mitochondrial | Urea cycle | NH₃ from Glutamic acid | Requires N-acetylglutamic acid (NAG)\n• CPS-II: Cytosolic | Pyrimidine synthesis | NH₃ from Glutamine | Does NOT require NAG\n\nC) De Novo Synthesis:\n1. CO₂ + Gln + ATP —[CPS-II]→ Carbamoyl Phosphate (CAP)\n2. CAP + Aspartate —[Aspartate Transcarbamoylase; Pacemaker: ATP(+), CTP(−)]→ Carbamoyl Aspartic Acid (CAA) + Pi\n3. CAA —[Dihydroorotase]→ Dihydroorotic Acid (DHOA) + H₂O\n4. DHOA + NAD⁺ —[Dihydroorotate Dehydrogenase]→ Orotic Acid (OA) + NADH + H⁺\n5. OA + PRPP —[Orotate Phosphoribosyltransferase]→ OMP + PPi\n6. OMP —[Orotidylic Acid Decarboxylase]→ UMP + CO₂\n7. UMP + ATP → UDP + ATP → UTP; UTP + ATP + Gln —[CTP Synthase]→ CTP\n8. UDP + NADPH+H⁺ —[Ribonucleotide Reductase]→ dUDP → dUMP + N⁵,N¹⁰-Methylene-THF —[Thymidylate Synthase; inhibited by 5-FU]→ TMP + H₂ folate\n\nD) Pyrimidine Catabolism (Liver):\n• Cytosine —(+½O₂, −NH₃)→ Uracil —[Dihydropyrimidine Dehydrogenase, NADPH]→ Dihydrouracil —(+H₂O)→ β-Ureidopropionate —[β-Ureidopropionase]→ β-Alanine + CO₂ + NH₃\n• Thymine —[Dihydropyrimidine Dehydrogenase, NADPH]→ Dihydrothymine —(+H₂O)→ β-Ureidoisobutyrate —[β-Ureidopropionase]→ β-Aminoisobutyrate + CO₂ + NH₃ (elevated in leukemia & severe X-ray)",
+    "rubric": [
+      "Contrasted CPS-I vs CPS-II across all 4 features (location, pathway, NH₃ donor, NAG requirement)",
+      "Wrote core de novo steps (CAP → CAA → DHOA → OA → OMP → UMP) with PRPP added at Step 5",
+      "Showed branches to CTP (CTP synthase) and TMP (Ribonucleotide reductase → Thymidylate synthase + N⁵,N¹⁰-methylene-THF)",
+      "Wrote both catabolism branches (Cytosine/Uracil → β-Alanine; Thymine → β-Aminoisobutyrate + CO₂ + NH₃)",
+      "Noted ATCase regulation (CTP−, ATP+) and β-aminoisobutyrate elevation in leukemia/X-ray"
+    ],
+    "explanation": "Key conceptual difference from purines: Pyrimidines build the 6-membered ring FIRST (orotic acid) and attach PRPP later (Step 5), and their catabolism yields water-soluble β-amino acids (never gout!). (في البيريميدين بتبني الحلقة الأول ثم تضيف PRPP، ونواتج الهدم β-alanine و β-aminoisobutyrate ذائبة في الماء)."
+  },
+  {
+    "id": "q-091",
+    "unit": "u4",
+    "type": "essay",
+    "source": "Dr. Shaimaa Ch.1 (p. 9) & Dr. Omnia Pt.1 Ch.3 (pp. 3–4, 12–13)",
+    "prompt": "Illustrate (with structured comparison tables): DNA vs RNA, and A-DNA vs B-DNA vs Z-DNA (plus H-DNA).",
+    "answer": "A) DNA vs RNA:\n| Feature | DNA | RNA |\n| Occurrence | Nuclei | Cytoplasm |\n| Sugar | β-Deoxyribose (2'-H) | β-Ribose (2'-OH) |\n| Bases | A, G, C, Thymine (T) | A, G, C, Uracil (U) |\n| Strands | Double helix (antiparallel) | Single-stranded |\n| Types | One main type | 3 types (mRNA 5%, tRNA 15%, rRNA 80%) |\n| Synthesis | Replication | Transcription |\n| Function | Replication, cell division, mRNA transcription | Protein synthesis |\n\nB) Forms of Nuclear DNA (High-Yield Comparison):\n| Feature | B-DNA | A-DNA | Z-DNA |\n| Handedness | Right-handed | Right-handed | Left-handed |\n| Shape vs B-DNA | Physiological standard (2 nm wide, 3.4 nm/turn, 10.4 bp/turn, major 2.2 nm / minor 1.2 nm) | Thicker & shorter than B-DNA | Longer & thinner than B-DNA; zigzag phosphodiester backbone |\n| Condition / Sequence | Normal physiological conditions | Low humidity | Alternating CGCGCG; stabilized by cations/polyamines (spermine, spermidine) & G/C methylation |\n| Biological Role | Main genomic form | Alters groove size & regulatory protein binding | Gene regulation (12–24 bp at 5' ends of genes) |\n\nC) H-DNA (Triplex): Triple-stranded helix formed by H-bonding of a 3rd strand into the major groove of B-DNA; expansion linked to myotonic dystrophy, muscular dystrophy, spinocerebellar ataxia & colon cancer.",
+    "rubric": [
+      "Compared DNA vs RNA on location, sugar, bases (T vs U), strands, types, synthesis, and function",
+      "Described B-DNA dimensions (right-handed, 10.4 bp/turn, 3.4 nm pitch, 2 nm width, 2.2/1.2 nm grooves)",
+      "Described A-DNA (low humidity, right-handed, thicker & shorter than B-DNA)",
+      "Described Z-DNA (left-handed, alternating CGCGCG, zigzag backbone, longer & thinner, stabilized by polyamines/methylation)",
+      "Defined H-DNA (3rd strand in major groove of B-DNA) and its associated diseases"
+    ],
+    "explanation": "Marked '✓ مهمة' in Dr. Omnia Pt.1 (p. 13)! Tables score full marks cleanly for comparison questions. (جدول المقارنة بين A و B و Z-DNA مكتوب جنبه مهمة جداً في الملزمة)."
+  },
+  {
+    "id": "q-092",
+    "unit": "u4",
+    "type": "essay",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 14–15)",
+    "prompt": "Illustrate (with labeled clover-leaf schematic & structural features): Transfer RNA (tRNA).",
+    "answer": "Labeled Clover-Leaf Schematic of tRNA (15% of cellular RNA; smallest RNA: 75–80 nt, MW 25,000–30,000 Da):\n\n               3'-OH\n                 A  ← Amino acid attachment site (reactive ester bond)\n                 C\n                 C     ← Acceptor Arm\n      5'-P — [Stem] —  (5'-terminus: >85% G, remainder C)\n         |       |\n   [D Loop] — [Stem] — [TΨC Loop]\n         |       \\ [Variable Loop]\n       [Anticodon Stem]\n        [Anticodon Loop]\n         (3-base Anticodon → base-pairs with mRNA codon)\n\nKey Structural & Functional Features:\n1. Clover-leaf secondary structure with base-paired stems, 3 main loops (D loop, Anticodon loop, TΨC loop) + Variable loop, and 2 free ends.\n2. 3'-terminus (Acceptor arm) ends in 5'-CCA-3'-OH, where its specific activated amino acid attaches via a reactive ester linkage.\n3. 5'-terminus (5'-P) carries Guanine (G) in >85% of tRNAs (Cytosine in the remainder).\n4. Anticodon loop at the opposite pole holds a nucleotide triplet complementary to an mRNA codon.\n5. At least 20 distinct tRNAs exist per cell (≥1 per amino acid) acting as adaptors carrying amino acids to ribosomes.",
+    "rubric": [
+      "Stated abundance (15%) and size (smallest RNA, 75–80 nucleotides, MW 25,000–30,000 Da)",
+      "Labeled all clover-leaf parts: Acceptor arm, D loop, Anticodon loop/anticodon, Variable loop, TΨC loop",
+      "Specified 3'-terminus sequence (CCA-OH) and ester bond attachment of activated amino acid",
+      "Specified 5'-terminus (5'-P; >85% G, remainder C)",
+      "Explained adaptor function (anticodon base-pairs with mRNA codon to discharge amino acid)"
+    ],
+    "explanation": "Double-underlined '✓ مهمة' + 'mcq' in Dr. Omnia Pt.1 (pp. 14–15)! Always label 3'-CCA-OH, 5'-P (G), D loop, TΨC loop, Variable loop, and Anticodon loop. (رسمة الـ tRNA عليها علامة مهمة جداً و MCQ: لازم تكتب 3'-CCA-OH و 5'-P والـ 3 حلقات الأساسية + Variable loop)."
+  },
+  {
+    "id": "q-093",
+    "unit": "u5",
+    "type": "essay",
+    "source": "Dr. Omnia Pt.1 Ch.3 (pp. 16–18)",
+    "prompt": "Illustrate (with replication fork diagram & enzyme sequence): DNA Replication on the Leading and Lagging Strands.",
+    "answer": "Replication Fork Schematic:\n\n                 3' ←─── Template (Leading) ───┐\n   5' [RNA primer]═════DNA Pol III════▶ 3'     │ [DNA Helicase] ══ 5'/3' Parent dsDNA\n                  (Continuous synthesis)       │  (+ DNA Gyrase ahead relieving + supertwists)\n   [SSB / DBP along both single strands]       │\n   3' ◀═[DNA Pol III]══[primer] ◀═[Pol III]═5' │\n                 5' ─── Template (Lagging) ────┘\n              (Discontinuous Okazaki fragments)\n\nStepwise Enzyme Roles:\n1. DNA Helicase: Unwinds double helix by breaking H-bonds.\n2. DNA Binding Proteins (DBP / SSB): Bind separated strands preventing re-annealing.\n3. DNA Gyrase: Relieves positive supertwists ahead of the fork by nicking & resealing phosphodiester bonds.\n4. Leading Strand: Synthesized continuously (5' → 3') toward the fork by DNA Polymerase III.\n5. Lagging Strand (Discontinuous — Okazaki Fragments):\n   a) Primase (RNA polymerase) synthesizes short RNA primers.\n   b) DNA Polymerase III extends 5' → 3' from each primer's 3'-end forming Okazaki fragments.\n   c) DNA Polymerase I removes RNA primers and fills exposed gaps with DNA.\n   d) DNA Ligase joins Okazaki fragments into a continuous complementary strand.",
+    "rubric": [
+      "Drew/mapped fork polarity showing antiparallel parent strands and 5' → 3' synthesis on both new strands",
+      "Included DNA Helicase (unwinding), SSB/DBP (keeping strands apart), and DNA Gyrase (relieving positive supertwists)",
+      "Distinguished Leading strand (continuous) vs Lagging strand (discontinuous Okazaki fragments)",
+      "Sequenced all 4 lagging-strand enzymes correctly (Primase → DNA Pol III → DNA Pol I → DNA Ligase)"
+    ],
+    "explanation": "Every strand grows strictly 5' → 3'; because the two templates are antiparallel, one grows continuously toward the fork (leading) and the other grows discontinuously away from it (lagging via Okazaki fragments). (كل شريط جديد بيتبني من 5' لـ 3'، ولأن القالبين متعاكسين فواحد مستمر Leading والتاني متقطع Lagging بقطع أوكازاكي)."
+  },
+  {
+    "id": "q-094",
+    "unit": "u6",
+    "type": "essay",
+    "source": "Dr. Omnia Pt.2 Ch.4 (pp. 4–9)",
+    "prompt": "Illustrate (with stage flowcharts & antibiotic target table): Translation (Initiation, Elongation, Termination) and Antibiotics Inhibiting Transcription & Translation.",
+    "answer": "A) Translation Stages:\n1. Initiation (80S Initiation Complex):\n   • Formylation: Met-tRNA + N¹⁰-formyl-THF —[Transformylase]→ fMet-tRNA\n   • 80S + IF-1, IF-3 → 40S(IF-1,3) + 60S\n   • fMet-tRNA + IF-2·GTP → Ternary complex → + 40S(IF-1,3) → 43S Preinitiation complex\n   • mRNA + IF-4 (cap-binding) + ATP → binds 43S → 48S Initiation complex (fMet-tRNA paired with 5'-AUG)\n   • 48S + 60S → (release IF-1,2,3 + GDP + Pi) → 80S Initiation complex (fMet-tRNA in P-site; A-site empty)\n\n2. Elongation (Cyclic):\n   • Binding: Aminoacyl-tRNA + EF-Tu (EF-1) + GTP → enters empty A-site (releases EF-1 + GDP + Pi)\n   • Peptide bond: Peptidyl transferase transfers peptide from P-site to A-site aminoacyl-tRNA → dipeptidyl-tRNA in A-site, uncharged tRNA in P-site\n   • Translocation (EF-G / EF-2 / translocase + GTP): (a) uncharged tRNA exits P-site, (b) peptidyl-tRNA shifts A → P site, (c) mRNA moves 3 nucleotides (1 codon)\n\n3. Termination:\n   • Stop codon (UAA, UAG, or UGA) enters A-site → recognized by RF₁ (UAA/UAG) or RF₂ (UAA/UGA)\n   • RF activates Peptidyl transferase (+ H₂O/GTP) → hydrolyzes polypeptide–tRNA bond in P-site\n   • Polypeptide, tRNA, 40S & 60S subunits dissociate\n\nB) Antibiotic Inhibitors Table:\n| Antibiotic | Process & Target | Mechanism |\n| Rifamycin | Transcription (RNA Pol β subunit) | Blocks 1st phosphodiester bond (initiation) |\n| Actinomycin | Transcription (dsDNA) | Binds tightly to dsDNA, blocking template |\n| Streptomycin | Translation (Initiation) | Blocks fMet-tRNA binding & causes mRNA misreading |\n| Tetracycline | Translation (40S subunit) | Inhibits aminoacyl-tRNA binding |\n| Chloramphenicol | Translation (Bacterial 50S) | Inhibits peptidyl transferase |\n| Cycloheximide | Translation (Animal 60S) | Inhibits peptidyl transferase |\n| Erythromycin | Translation (Bacterial 50S) | Inhibits translocation |",
+    "rubric": [
+      "Outlined Initiation steps (fMet-tRNA via N¹⁰-formyl-THF, IF-1/2/3/4, GTP, fMet-tRNA positioned in P-site at AUG)",
+      "Outlined Elongation cycle (EF-Tu/EF-1 + GTP to A-site, Peptidyl transferase, EF-G/EF-2 + GTP translocation by 3 nt)",
+      "Outlined Termination (UAA/UAG/UGA, RF₁ vs RF₂, peptidyl transferase hydrolysis, 40S/60S dissociation)",
+      "Correctly listed mechanisms of both transcription antibiotics (Rifamycin, Actinomycin) and all 5 translation antibiotics (Streptomycin, Tetracycline, Chloramphenicol, Cycloheximide, Erythromycin)"
+    ],
+    "explanation": "Master summary of Chapter 4: know every factor (IF-1/2/3/4, EF-Tu/EF-G, RF1/RF2), which site each tRNA occupies, and the exact target of all 7 antibiotics! (ملخص الفصل الرابع كامل: عوامل البداية والاستطالة والإنهاء وجدول الـ 7 مضادات حيوية)."
+  },
+  {
+    "id": "q-095",
+    "unit": "u7",
+    "type": "essay",
+    "source": "Dr. Omnia Pt.2 Ch.5 (pp. 12–14)",
+    "prompt": "Illustrate (with tables & mRNA sequence diagrams): Gene Mutations — Sickle Cell Anemia (HbS) Missense Mutation vs Frameshift Deletion (–1) and In-Frame Deletion (–3).",
+    "answer": "A) Classification of Base Substitutions (Most common mutation):\n• Transition: Purine ↔ Purine OR Pyrimidine ↔ Pyrimidine\n• Transversion: Purine ↔ Pyrimidine\n• Coding Effects:\n  1. Silent: Forms synonym codon → same amino acid (no protein change)\n  2. Missense: Changes amino acid → e.g., Sickle Cell Anemia (HbS)\n  3. Nonsense: Converts amino acid codon → Stop codon → premature termination, nonfunctional protein (e.g., Thalassemia)\n\nB) Sickle Cell Anemia (HbS) Missense Mutation Table:\n| Hemoglobin | β-globin coding strand | mRNA codon | Amino acid at Position 6 (β-chain) |\n| Normal Hb | GAG | GAG | Glu |\n| HbS | GTG | GUG | Val |\n\nC) Deletion –1 (Frameshift) vs Deletion –3 (In-Frame) Diagram:\n• Original mRNA:\n  AUG – GCC – UCU – UGC – AAA – GGC – UAU – AGU – AGU – UAG\n  Met   Ala   Ser   Cys   Lys   Gly   Tyr   Ser   Ser   STOP\n\n• Deletion –1 (U from UCU) → Frameshift Mutation (alters all downstream codons; nonfunctional):\n  AUG – GCC – CUU – GCA – AAG – GCU – AUA – GUA – GUU – AG\n  Met   Ala   Leu   Ala   Lys   Ala   Thr*  Val   Val   (stop lost)\n  (*printed verbatim as 'thr' in lecture diagram; biological codon AUA encodes Ile)\n\n• Deletion –3 (UGC) → In-Frame Deletion (NO frameshift; deletes only 1 amino acid — Cys):\n  AUG – GCC – UCU – AAA – GGC – UAU – AGU – AGU – UAG\n  Met   Ala   Ser   Lys   Gly   Tyr   Ser   Ser   STOP",
+    "rubric": [
+      "Defined Transition vs Transversion and distinguished Silent, Missense, and Nonsense (Thalassemia) mutations",
+      "Completed the Sickle Cell (HbS) table accurately (GAG→GTG coding strand, GAG→GUG mRNA, Glu→Val at position 6)",
+      "Illustrated Deletion –1 (U) showing reading frame shift across all downstream codons",
+      "Illustrated Deletion –3 (UGC) showing preserved reading frame with only Cys deleted and STOP retained"
+    ],
+    "explanation": "Covers the exact table (p. 13) and boxed sequence diagram (p. 14) of Chapter 5. Remember: HbS is GAG→GUG (Glu→Val at pos. 6), Thalassemia is Nonsense, and deleting 1–2 bases causes a frameshift while deleting 3 bases removes 1 amino acid in-frame. (جدول الأنيميا المنجلية HbS + رسمة حذف قاعدة واحدة Frameshift مقابل حذف 3 قواعد بدون إزاحة)."
+  }
+]
